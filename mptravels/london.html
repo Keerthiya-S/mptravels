@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TravelMate - London</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="packages.css"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  
+  <style>
+    .place-img { height: 160px; object-fit: cover; border-radius: 8px; }
+    .package-card { margin-bottom: 30px; }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <div>
+    <img src="images/mp-logo.png" alt="TravelMate Logo" class="logo img-fluid me-2">
+    <a class="navbar-brand" href="#">MP Travels</a></div>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link " href="index.php">Home</a></li>
+
+        <!-- Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link active" href="packages.php">Packages</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="india.html">India</a></li>
+            <li><a class="dropdown-item" href="switzerland.html">Switzerland</a></li>
+            <li><a class="dropdown-item" href="maldives.html">Maldives</a></li>
+            <li><a class="dropdown-item" href="dubai.html">Dubai</a></li>
+            <li><a class="dropdown-item" href="thailand.html">Thailand</a></li>
+            <li><a class="dropdown-item" href="singapore.html">Singapore</a></li>
+            <li><a class="dropdown-item" href="paris.html">Paris</a></li>
+            <li><a class="dropdown-item" href="italy.html">Italy</a></li>
+            <li><a class="dropdown-item" href="london">London</a></li>
+            <li><a class="dropdown-item" href="usa.html">USA</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.php">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.php">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <!-- Hero -->
+  <header class="packages-hero text-white text-center d-flex align-items-center"
+          style="background-image:url('images/london_hero.jpg');">
+          <!-- Firefly animation background -->
+  <canvas id="canvas"></canvas>
+    <div class="container">
+      <h1 class="display-4" data-aos="fade-up">Discover London</h1>
+      <p class="lead" data-aos="fade-up">Big Ben, Buckingham Palace, Tower Bridge & vibrant culture.</p>
+    </div>
+  </header>
+
+  <!-- London Packages Section -->
+<section class="py-5">
+  <div class="container">
+    <div class="row g-4">
+
+     <!-- Westminster & Big Ben Card -->
+<div class="col-md-4" data-aos="flip-left">
+  <div class="card package-card">
+    <img src="images/bigben.jpg" class="card-img-top" alt="Westminster & Big Ben">
+    <div class="card-body">
+      <h5 class="card-title">Westminster & Big Ben</h5>
+      <p class="card-text">Historic parliament, river views & classic London icons.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#westminsterModal">
+        View Plan
+      </button>
+    </div>
+  </div>
+</div>
+<!-- Westminster & Big Ben Modal -->
+<div class="modal fade" id="westminsterModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Westminster & Big Ben – Tour Itinerary</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <!-- Slideshow -->
+        <div id="westminsterCarousel"
+             class="carousel slide"
+             data-bs-ride="carousel"
+             data-bs-interval="2500"
+             data-bs-pause="hover">
+
+          <div class="carousel-inner">
+
+            <!-- Slide 1: Big Ben -->
+            <div class="carousel-item active">
+              <img src="images/Big Ben.jpg" class="d-block w-100" alt="Big Ben London">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Big Ben</h5>
+                <p>London’s most iconic clock tower on the River Thames.</p>
+              </div>
+            </div>
+
+            <!-- Slide 2: Westminster Abbey -->
+            <div class="carousel-item">
+              <img src="images/Westminster Abbey.jpg" class="d-block w-100" alt="Westminster Abbey">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Westminster Abbey</h5>
+                <p>Historic church known for royal weddings & coronations.</p>
+              </div>
+            </div>
+
+            <!-- Slide 3: Houses of Parliament -->
+            <div class="carousel-item">
+              <img src="images/Houses of Parliament.jpg" class="d-block w-100" alt="Houses of Parliament London">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Houses of Parliament</h5>
+                <p>Stunning Gothic-style government building.</p>
+              </div>
+            </div>
+
+            <!-- Slide 4: Thames River Walk -->
+            <div class="carousel-item">
+              <img src="images/Thames River Walk.jpg" class="d-block w-100" alt="Thames River Walk">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Thames River Walk</h5>
+                <p>Beautiful riverside walk with scenic London views.</p>
+              </div>
+            </div>
+
+            <!-- Slide 5: London Red Bus View -->
+            <div class="carousel-item">
+              <img src="images/Classic London Streets.jpg" class="d-block w-100" alt="London City View Red Bus">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Classic London Streets</h5>
+                <p>Red buses, phone booths & charming British streets.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#westminsterCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+
+          <button class="carousel-control-next" type="button" data-bs-target="#westminsterCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+
+        </div>
+
+        <!-- Westminster Itinerary -->
+        <div class="mt-4">
+          <h5>📅 1 Day Westminster & Big Ben Tour Plan</h5>
+          <ul>
+            <li><strong>Morning:</strong> Big Ben → Houses of Parliament Photo Stop</li>
+            <li><strong>Afternoon:</strong> Westminster Abbey Tour → Thames Walk</li>
+            <li><strong>Evening:</strong> London Eye (Optional) → Street Photos</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="modal-footer d-flex justify-content-between">
+
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+
+        <button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#westminsterMoreDetails">
+          More Details
+        </button>
+
+      </div>
+
+      <!-- More Details Section -->
+      <div class="collapse p-3 border-top" id="westminsterMoreDetails">
+        <h6>Contact Us for More Information</h6>
+        <p>
+          📞 Phone: +91 9677519253, 6382073734 <br>
+          📧 Email: mptravelsmadurai@gmail.com <br>
+          
+        </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  #westminsterCarousel .carousel-item img {
+    height: 380px;
+    width: 100%;
+    object-fit: cover;
+  }
+</style>
+
+
+      <!-- Royal London Card -->
+<div class="col-md-4" data-aos="flip-left">
+  <div class="card package-card">
+    <img src="images/london.jpg" class="card-img-top" alt="Royal London">
+    <div class="card-body">
+      <h5 class="card-title">Royal London</h5>
+      <p class="card-text">Palaces, guards, royal parks & iconic British heritage.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#royalLondonModal">
+        View Plan
+      </button>
+    </div>
+  </div>
+</div>
+<!-- Royal London Modal -->
+<div class="modal fade" id="royalLondonModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Royal London – Tour Itinerary</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <!-- Slideshow -->
+        <div id="royalLondonCarousel"
+             class="carousel slide"
+             data-bs-ride="carousel"
+             data-bs-interval="2500"
+             data-bs-pause="hover">
+
+          <div class="carousel-inner">
+
+            <!-- Slide 1: Buckingham Palace -->
+            <div class="carousel-item active">
+              <img src="images/Buckingham Palace.jpg" class="d-block w-100" alt="Buckingham Palace London">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Buckingham Palace</h5>
+                <p>The official residence of the British monarch.</p>
+              </div>
+            </div>
+
+            <!-- Slide 2: Changing of the Guard -->
+            <div class="carousel-item">
+              <img src="images/Changing of the Guard.jpg" class="d-block w-100" alt="Changing of the Guard London">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Changing of the Guard</h5>
+                <p>Iconic royal ceremony outside Buckingham Palace.</p>
+              </div>
+            </div>
+
+            <!-- Slide 3: Kensington Palace -->
+            <div class="carousel-item">
+              <img src="images//Kensington Palace.jpg" class="d-block w-100" alt="Kensington Palace London">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Kensington Palace</h5>
+                <p>Historic royal residence & beautiful palace grounds.</p>
+              </div>
+            </div>
+
+            <!-- Slide 4: St. James’s Park -->
+            <div class="carousel-item">
+              <img src="images/St. James’s Park.jpg" class="d-block w-100" alt="St James Park London">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>St. James’s Park</h5>
+                <p>London’s oldest royal park with lakes & wildlife.</p>
+              </div>
+            </div>
+
+            <!-- Slide 5: Horse Guards Parade -->
+            <div class="carousel-item">
+              <img src="images/Horse Guards Parade.jpg" class="d-block w-100" alt="Horse Guards Parade London">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Horse Guards Parade</h5>
+                <p>Royal cavalry display grounds with traditional uniforms.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#royalLondonCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+
+          <button class="carousel-control-next" type="button" data-bs-target="#royalLondonCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+
+        </div>
+
+        <!-- Itinerary -->
+        <div class="mt-4">
+          <h5>📅 1 Day Royal London Tour Plan</h5>
+          <ul>
+            <li><strong>Morning:</strong> Buckingham Palace → Changing of the Guard</li>
+            <li><strong>Afternoon:</strong> Kensington Palace → St. James’s Park Walk</li>
+            <li><strong>Evening:</strong> Horse Guards Parade → London Royal Streets</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="modal-footer d-flex justify-content-between">
+
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+
+        <button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#royalLondonMoreDetails">
+          More Details
+        </button>
+
+      </div>
+
+      <!-- More Details Section -->
+      <div class="collapse p-3 border-top" id="royalLondonMoreDetails">
+        <h6>Contact Us for More Information</h6>
+        <p>
+          📞 Phone: +91 9677519253, 6382073734 <br>
+          📧 Email: mptravelsmadurai@gmail.com<br>
+          
+        </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  #royalLondonCarousel .carousel-item img {
+    height: 380px;
+    width: 100%;
+    object-fit: cover;
+  }
+</style>
+
+
+     <!-- Tower of London & Tower Bridge Card -->
+<div class="col-md-4" data-aos="flip-left">
+  <div class="card package-card">
+    <img src="images/towerbridge.jpg" class="card-img-top" alt="Tower of London & Tower Bridge">
+    <div class="card-body">
+      <h5 class="card-title">Tower of London & Tower Bridge</h5>
+      <p class="card-text">Historic fortress & iconic opening bridge over the Thames.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#towerLondonModal">
+        View Plan
+      </button>
+    </div>
+  </div>
+</div>
+<!-- Tower of London & Tower Bridge Modal -->
+<div class="modal fade" id="towerLondonModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Tower of London & Tower Bridge – Tour Itinerary</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <!-- Slideshow -->
+        <div id="towerLondonCarousel"
+             class="carousel slide"
+             data-bs-ride="carousel"
+             data-bs-interval="2500"
+             data-bs-pause="hover">
+
+          <div class="carousel-inner">
+
+            <!-- Slide 1: Tower Bridge -->
+            <div class="carousel-item active">
+              <img src="images/Tower Bridge.jpg" class="d-block w-100" alt="Tower Bridge London">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Tower Bridge</h5>
+                <p>London’s iconic Victorian bascule bridge with glass walkways.</p>
+              </div>
+            </div>
+
+            <!-- Slide 2: Tower of London -->
+            <div class="carousel-item">
+              <img src="images/Tower of London.jpg" class="d-block w-100" alt="Tower of London">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Tower of London</h5>
+                <p>Historic fortress housing royal jewels & medieval stories.</p>
+              </div>
+            </div>
+
+            <!-- Slide 3: Tower Bridge Interior -->
+            <div class="carousel-item">
+              <img src="images/Tower Bridge Glass Walkway.jpg" class="d-block w-100" alt="Tower Bridge Walkway">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Tower Bridge Glass Walkway</h5>
+                <p>See the Thames from the stunning glass floor walkway.</p>
+              </div>
+            </div>
+
+            <!-- Slide 4: Crown Jewels -->
+            <div class="carousel-item">
+              <img src="images/Crown Jewels.jpg" class="d-block w-100" alt="Crown Jewels at Tower of London">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Crown Jewels</h5>
+                <p>View the world-famous crowns & royal treasures.</p>
+              </div>
+            </div>
+
+            <!-- Slide 5: River Thames Walk -->
+            <div class="carousel-item">
+              <img src="images/Thames Riverside Walk.jpg" class="d-block w-100" alt="Thames Walk by Tower Bridge">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Thames Riverside Walk</h5>
+                <p>Beautiful riverside walk with perfect photo spots.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#towerLondonCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+
+          <button class="carousel-control-next" type="button" data-bs-target="#towerLondonCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+
+        <!-- Itinerary -->
+        <div class="mt-4">
+          <h5>📅 1 Day Tower of London & Tower Bridge Plan</h5>
+          <ul>
+            <li><strong>Morning:</strong> Tower of London Tour → Crown Jewels → Medieval Prison</li>
+            <li><strong>Afternoon:</strong> Tower Bridge Exhibition → Glass Walkway → Engine Rooms</li>
+            <li><strong>Evening:</strong> Thames Riverside Walk → Photos of Bridge Lift (if scheduled)</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="modal-footer d-flex justify-content-between">
+
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+
+        <button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#towerLondonMoreDetails">
+          More Details
+        </button>
+
+      </div>
+
+      <!-- More Details Section -->
+      <div class="collapse p-3 border-top" id="towerLondonMoreDetails">
+        <h6>Contact Us for More Information</h6>
+        <p>
+          📞 Phone: +91 9677519253, 6382073734 <br>
+          📧 Email: mptravelsmadurai@gmail.com<br>
+          
+        </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  #towerLondonCarousel .carousel-item img {
+    height: 380px;
+    width: 100%;
+    object-fit: cover;
+  }
+</style>
+
+
+    </div><!-- /row -->
+  </div>
+</section>
+
+<!-- Westminster & Big Ben Modal -->
+<div class="modal fade" id="westminsterModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-md">
+    <div class="modal-content">
+      <div class="modal-header" style="background-color: rgba(240,180,25,1); color: white;">
+        <h5 class="modal-title">Westminster & Big Ben Itinerary</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <ul>
+          <li>Tour of Westminster Abbey</li>
+          <li>Big Ben & Houses of Parliament</li>
+          <li>Walk along the River Thames</li>
+        </ul>
+        <div class="row g-2">
+          <div class="col-6"><img src="images/parliament.jpg" class="place-img w-100" alt="Parliament"></div>
+          <div class="col-6"><img src="images/thames.jpg" class="place-img w-100" alt="River Thames"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Buckingham Palace Modal -->
+<div class="modal fade" id="buckinghamModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-md">
+    <div class="modal-content">
+      <div class="modal-header" style="background-color: rgba(240,180,25,1); color: white;">
+        <h5 class="modal-title">Royal London Itinerary</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <ul>
+          <li>Buckingham Palace exterior tour</li>
+          <li>Changing of the Guard ceremony</li>
+          <li>Walk through St. James's Park</li>
+        </ul>
+        <div class="row g-2">
+          <div class="col-6"><img src="images/exterior.jpg" class="place-img w-100" alt="Buckingham exterior"></div>
+          <div class="col-6"><img src="images/stjamespark.jpg" class="place-img w-100" alt="St. James Park"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Tower of London & Tower Bridge Modal -->
+<div class="modal fade" id="towerModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-md">
+    <div class="modal-content">
+      <div class="modal-header" style="background-color: rgba(240,180,25,1); color: white;">
+        <h5 class="modal-title">Tower of London & Tower Bridge Itinerary</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <ul>
+          <li>Explore Tower of London</li>
+          <li>See the Crown Jewels</li>
+          <li>Walk across Tower Bridge</li>
+        </ul>
+        <div class="row g-2">
+          <div class="col-6"><img src="images/toweroflondon.jpg" class="place-img w-100" alt="Tower of London"></div>
+          <div class="col-6"><img src="images/bridge_walk.jpg" class="place-img w-100" alt="Tower Bridge Walk"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-row">
+      <!-- Logo & Description -->
+      <div class="footer-col" data-aos="fade-right">
+        <img src="images/mp-logo.png" alt="mp Travels" class="footer-logo">
+        <p>Best Travel, Tours and Car Services in South India. We offer special packages.</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <!-- Information Links -->
+        <div class="footer-col" data-aos="fade-right">
+          <h4>Information</h4>
+          <ul>
+            <li><a href="index.php">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="packages.php">Packages</a></li>
+            <li><a href="contact.php">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Packages Links -->
+        <div class="footer-col" data-aos="fade-right">
+          <h4>Popular Packages</h4>
+          <ul>
+            <li><a href="maldives.html">Maldives</a></li>
+            <li><a href="paris.html">Paris</a></li>
+            <li><a href="dubai.html">Dubai</a></li>
+            <li><a href="india.html">India</a></li>
+          </ul>
+        </div>
+
+      <!-- Contact Info -->
+      <div class="footer-col" data-aos="fade-right">
+        <h4>Official Info</h4>
+        <p><strong>Head Office:</strong> 28 Muthuramalingapuram, 2nd Street, K. Pudur, Madurai-7.</p>
+        <p><strong>Email:</strong> mptravelsmadurai@gmail.com</p>
+        <p><strong>Phone:</strong> +91 9677519253, 6382073734</p>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <hr>
+    <div class="footer-bottom text-center">
+      <p>&copy; <span id="year"></span> MP Travels. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+<!-- ✅ WhatsApp Floating Button -->
+  <a href="https://wa.me/919677519253" class="whatsapp-float" target="_blank" title="Chat with us on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+<script>
+let c = init("canvas"),
+  w = (canvas.width = window.innerWidth),
+  h = (canvas.height = window.innerHeight);
+
+class firefly {
+  constructor() {
+    this.x = Math.random() * w;
+    this.y = Math.random() * h;
+    this.s = Math.random() * 2;
+    this.ang = Math.random() * 2 * Math.PI;
+    this.v = (this.s * this.s) / 4;
+  }
+  move() {
+    this.x += this.v * Math.cos(this.ang);
+    this.y += this.v * Math.sin(this.ang);
+    this.ang += Math.random() * (20 * Math.PI / 180) - (10 * Math.PI / 180);
+  }
+  show() {
+    c.beginPath();
+    c.arc(this.x, this.y, this.s, 0, 2 * Math.PI);
+    c.fillStyle = "#fddba3";
+    c.shadowBlur = 8;      /* soft glow effect */
+    c.shadowColor = "#fddba3";
+    c.fill();
+  }
+}
+
+let f = [];
+
+function draw() {
+  if (f.length < 100) {
+    for (let j = 0; j < 10; j++) f.push(new firefly());
+  }
+  for (let i = 0; i < f.length; i++) {
+    f[i].move();
+    f[i].show();
+    if (f[i].x < 0 || f[i].x > w || f[i].y < 0 || f[i].y > h) {
+      f.splice(i, 1);
+    }
+  }
+}
+
+function init(elemid) {
+  let canvas = document.getElementById(elemid),
+    c = canvas.getContext("2d");
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+  return c;
+}
+
+window.requestAnimFrame = (function() {
+  return (
+    window.requestAnimationFrame ||
+    window.webkitRequestAnimationFrame ||
+    window.mozRequestAnimationFrame ||
+    function(callback) {
+      window.setTimeout(callback, 1000 / 60);
+    }
+  );
+})();
+
+function loop() {
+  window.requestAnimFrame(loop);
+  c.clearRect(0, 0, w, h);
+  draw();
+}
+
+window.addEventListener("resize", function() {
+  w = canvas.width = window.innerWidth;
+  h = canvas.height = window.innerHeight;
+});
+
+loop();
+</script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/index.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+        AOS.init({
+            duration: 1000, // animation duration in ms
+            offset: 100, // offset (in px) from the original trigger point
+            once: true, // whether animation should happen only once
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TravelMate - Switzerland</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="packages.css">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  <style>
+    .place-img {
+      height: 150px;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+    .package-card {
+      margin-bottom: 30px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <div>
+    <img src="images/mp-logo.png" alt="TravelMate Logo" class="logo img-fluid me-2">
+    <a class="navbar-brand" href="#">MP Travels</a></div>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link " href="index.php">Home</a></li>
+
+        <!-- Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link active" href="packages.php">Packages</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="india.html">India</a></li>
+            <li><a class="dropdown-item" href="switzerland.html">Switzerland</a></li>
+            <li><a class="dropdown-item" href="maldives.html">Maldives</a></li>
+            <li><a class="dropdown-item" href="dubai.html">Dubai</a></li>
+            <li><a class="dropdown-item" href="thailand.html">Thailand</a></li>
+            <li><a class="dropdown-item" href="singapore.html">Singapore</a></li>
+            <li><a class="dropdown-item" href="paris.html">Paris</a></li>
+            <li><a class="dropdown-item" href="italy.html">Italy</a></li>
+            <li><a class="dropdown-item" href="london">London</a></li>
+            <li><a class="dropdown-item" href="usa.html">USA</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.php">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.php">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+  <!-- Hero Section -->
+  <header class="packages-hero text-white text-center d-flex align-items-center"
+          style="background-image:url('images/swit.jpg');">
+          <!-- Firefly animation background -->
+  <canvas id="canvas"></canvas>
+    <div class="container">
+      <h1 class="display-4" data-aos="fade-up">Explore Switzerland</h1>
+      <p class="lead" data-aos="fade-up">Alpine beauty, lakes, and unforgettable experiences!</p>
+    </div>
+  </header>
+
+  <!-- Switzerland Packages Section -->
+<section class="py-5">
+  <div class="container">
+    <div class="row g-4">
+<!-- Zurich Card -->
+<div class="col-md-4" data-aos="flip-left">
+  <div class="card package-card">
+    <img src="images/zurich.jpg" class="card-img-top" alt="Zurich">
+    <div class="card-body">
+      <h5 class="card-title">Zurich</h5>
+      <p class="card-text">Snow peaks, lakes & stunning Swiss landscapes.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#zurichModal">
+        View Plan
+      </button>
+    </div>
+  </div>
+</div>
+<!-- Zurich Modal -->
+<div class="modal fade" id="zurichModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Zurich Tour Itinerary</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <!-- Zurich Carousel -->
+        <div id="zurichCarousel" 
+             class="carousel slide" 
+             data-bs-ride="carousel"
+             data-bs-interval="2500"
+             data-bs-pause="hover">
+
+          <div class="carousel-inner">
+
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+              <img src="images/Lake_Zurich.jpg" class="d-block w-100" alt="Lake Zurich">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Lake Zurich</h5>
+                <p>Beautiful lakeside views & boat rides.</p>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+              <img src="images/Mount _Titlis.jpg" class="d-block w-100" alt="Mount Titlis">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Mount Titlis</h5>
+                <p>Snow adventures, cable car & cliff walk.</p>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+              <img src="images/Rhine_Falls.jpg" class="d-block w-100" alt="Rhine Falls">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Rhine Falls</h5>
+                <p>Europe's largest and most breathtaking waterfall.</p>
+              </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="carousel-item">
+              <img src="images/oldtown.jpg" class="d-block w-100" alt="Old Town Zurich">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Zurich Old Town</h5>
+                <p>Historical streets, cafes & European charm.</p>
+              </div>
+            </div>
+
+            <!-- Slide 5 -->
+            <div class="carousel-item">
+              <img src="images/Bahnhofstrasse.jpg" class="d-block w-100" alt="Bahnhofstrasse">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Bahnhofstrasse</h5>
+                <p>One of the world’s most luxurious shopping streets.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#zurichCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#zurichCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+
+        </div>
+
+        <!-- Zurich Itinerary -->
+        <div class="mt-4">
+          <h5>📅 4 Days Zurich Tour Plan</h5>
+          <ul>
+            <li><strong>Day 1:</strong> Zurich City Tour – Lake Zurich, Old Town</li>
+            <li><strong>Day 2:</strong> Mount Titlis – Cable Car, Snow Activities</li>
+            <li><strong>Day 3:</strong> Rhine Falls – Boat Ride & Photography</li>
+            <li><strong>Day 4:</strong> Bahnhofstrasse Shopping & Return</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="modal-footer d-flex justify-content-between">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+
+        <button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#zurichMoreDetails">
+          More Details
+        </button>
+      </div>
+
+      <!-- More Details -->
+      <div class="collapse p-3 border-top" id="zurichMoreDetails">
+        <h6>Contact Us for More Information</h6>
+        <p>
+          📞 Phone: +91 9677519253, 6382073734 <br>
+          📧 Email: travel@example.com <br>
+         
+        </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  #zurichCarousel .carousel-item img {
+    height: 380px;
+    width: 100%;
+    object-fit: cover;
+  }
+</style>
+
+     <!-- Lucerne Card -->
+<div class="col-md-4" data-aos="flip-left">
+  <div class="card package-card">
+    <img src="images/lucerne.avif" class="card-img-top" alt="Lucerne">
+    <div class="card-body">
+      <h5 class="card-title">Lucerne</h5>
+      <p class="card-text">Lakes, bridges, mountains & stunning Swiss beauty.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#lucerneModal">
+        View Plan
+      </button>
+    </div>
+  </div>
+</div>
+<!-- Lucerne Modal -->
+<div class="modal fade" id="lucerneModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Lucerne Tour Itinerary</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <!-- Lucerne Slideshow -->
+        <div id="lucerneCarousel" 
+             class="carousel slide" 
+             data-bs-ride="carousel"
+             data-bs-interval="2500"
+             data-bs-pause="hover">
+
+          <div class="carousel-inner">
+
+            <!-- Slide 1: Chapel Bridge -->
+            <div class="carousel-item active">
+              <img src="images/Chapel_Bridge.jpg" class="d-block w-100" alt="Chapel Bridge">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Chapel Bridge</h5>
+                <p>Iconic wooden bridge & water tower in Lucerne.</p>
+              </div>
+            </div>
+
+            <!-- Slide 2: Lake Lucerne -->
+            <div class="carousel-item">
+              <img src="images/Lake_Lucerne.jpg" class="d-block w-100" alt="Lake Lucerne">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Lake Lucerne</h5>
+                <p>Crystal-blue lake with amazing boat rides.</p>
+              </div>
+            </div>
+
+            <!-- Slide 3: Mount Pilatus -->
+            <div class="carousel-item">
+              <img src="images/Mount_Pilatus.jpg" class="d-block w-100" alt="Mount Pilatus">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Mount Pilatus</h5>
+                <p>Famous peak reachable by cable car or world’s steepest cogwheel railway.</p>
+              </div>
+            </div>
+
+            <!-- Slide 4: Mount Rigi -->
+            <div class="carousel-item">
+              <img src="images/Mount_Rigi.jpg" class="d-block w-100" alt="Mount Rigi">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Mount Rigi</h5>
+                <p>Queen of the mountains with hiking & panoramic views.</p>
+              </div>
+            </div>
+
+            <!-- Slide 5: Lion Monument -->
+            <div class="carousel-item">
+              <img src="images/lion.jpg" class="d-block w-100" alt="Lion Monument">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Lion Monument</h5>
+                <p>Historic stone carving symbolizing bravery & sacrifice.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#lucerneCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+
+          <button class="carousel-control-next" type="button" data-bs-target="#lucerneCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+
+        </div>
+
+        <!-- Itinerary -->
+        <div class="mt-4">
+          <h5>📅 3 Days Lucerne Tour Plan</h5>
+          <ul>
+            <li><strong>Day 1:</strong> Chapel Bridge, Old Town, Lion Monument</li>
+            <li><strong>Day 2:</strong> Mount Pilatus – Cable Car, Cliff Walk</li>
+            <li><strong>Day 3:</strong> Lake Lucerne Boat Cruise + Mount Rigi</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="modal-footer d-flex justify-content-between">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+
+        <button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#lucerneMoreDetails">
+          More Details
+        </button>
+      </div>
+
+      <!-- More Details Section -->
+      <div class="collapse p-3 border-top" id="lucerneMoreDetails">
+        <h6>Contact Us for More Information</h6>
+        <p>
+          📞 Phone: +91 9677519253, 6382073734 <br>
+          📧 Email: mptravelsmadurai@gmail.com <br>
+          
+        </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  #lucerneCarousel .carousel-item img {
+    height: 380px;
+    width: 100%;
+    object-fit: cover;
+  }
+</style>
+
+
+     <!-- Interlaken Card -->
+<div class="col-md-4" data-aos="flip-left">
+  <div class="card package-card">
+    <img src="images/interlaken.jpg" class="card-img-top" alt="Interlaken">
+    <div class="card-body">
+      <h5 class="card-title">Interlaken</h5>
+      <p class="card-text">Swiss Alps, adventure sports & magical mountain views.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#interlakenModal">
+        View Plan
+      </button>
+    </div>
+  </div>
+</div>
+<!-- Interlaken Modal -->
+<div class="modal fade" id="interlakenModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Interlaken Tour Itinerary</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <!-- Interlaken Slideshow -->
+        <div id="interlakenCarousel"
+             class="carousel slide"
+             data-bs-ride="carousel"
+             data-bs-interval="2500"
+             data-bs-pause="hover">
+
+          <div class="carousel-inner">
+
+            <!-- Slide 1: Harder Kulm -->
+            <div class="carousel-item active">
+              <img src="images/Harder_Kulm.jpg" class="d-block w-100" alt="Harder Kulm">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Harder Kulm</h5>
+                <p>Top viewpoint overlooking Interlaken & both lakes.</p>
+              </div>
+            </div>
+
+            <!-- Slide 2: Jungfraujoch -->
+            <div class="carousel-item">
+              <img src="images/jungfrau.jpg" class="d-block w-100" alt="Jungfraujoch">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Jungfraujoch</h5>
+                <p>“Top of Europe” – Ice Palace & stunning snow peaks.</p>
+              </div>
+            </div>
+
+            <!-- Slide 3: Lauterbrunnen Valley -->
+            <div class="carousel-item">
+              <img src="images/Lauterbrunnen.jpg" class="d-block w-100" alt="Lauterbrunnen Valley">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Lauterbrunnen</h5>
+                <p>“Valley of 72 waterfalls” with breathtaking scenery.</p>
+              </div>
+            </div>
+
+            <!-- Slide 4: Lake Thun -->
+            <div class="carousel-item">
+              <img src="images/Lake_Thun.jpg" class="d-block w-100" alt="Lake Thun">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Lake Thun</h5>
+                <p>Blue lake surrounded by mountains – perfect for boat rides.</p>
+              </div>
+            </div>
+
+            <!-- Slide 5: Lake Brienz -->
+            <div class="carousel-item">
+              <img src="images/Lake_Brienz.jpg" class="d-block w-100" alt="Lake Brienz">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Lake Brienz</h5>
+                <p>Beautiful turquoise water with scenic cruises.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#interlakenCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+
+          <button class="carousel-control-next" type="button" data-bs-target="#interlakenCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+
+        </div>
+
+        <!-- Interlaken Itinerary -->
+        <div class="mt-4">
+          <h5>📅 3 Days Interlaken Tour Plan</h5>
+          <ul>
+            <li><strong>Day 1:</strong> Harder Kulm Viewpoint, Lake Brienz Cruise</li>
+            <li><strong>Day 2:</strong> Jungfraujoch – Ice Palace, Snow Activities</li>
+            <li><strong>Day 3:</strong> Lauterbrunnen Valley + Lake Thun</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="modal-footer d-flex justify-content-between">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+
+        <button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#interlakenMoreDetails">
+          More Details
+        </button>
+      </div>
+
+      <!-- More Details Section -->
+      <div class="collapse p-3 border-top" id="interlakenMoreDetails">
+        <h6>Contact Us for More Information</h6>
+        <p>
+          📞 Phone: +91 9677519253, 6382073734 <br>
+          📧 Email: mptravelsmadurai@gmail.com <br>
+          
+        </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  #interlakenCarousel .carousel-item img {
+    height: 380px;
+    width: 100%;
+    object-fit: cover;
+  }
+</style>
+
+
+    </div>
+  </div>
+</section>
+
+
+ <!-- Footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-row">
+      <!-- Logo & Description -->
+      <div class="footer-col" data-aos="fade-right">
+        <img src="images/mp-logo.png" alt="mp Travels" class="footer-logo">
+        <p>Best Travel, Tours and Car Services in South India. We offer special packages.</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <!-- Information Links -->
+        <div class="footer-col" data-aos="fade-right">
+          <h4>Information</h4>
+          <ul>
+            <li><a href="index.php">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="packages.php">Packages</a></li>
+            <li><a href="contact.php">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Packages Links -->
+        <div class="footer-col" data-aos="fade-right">
+          <h4>Popular Packages</h4>
+          <ul>
+            <li><a href="maldives.html">Maldives</a></li>
+            <li><a href="paris.html">Paris</a></li>
+            <li><a href="dubai.html">Dubai</a></li>
+            <li><a href="india.html">India</a></li>
+          </ul>
+        </div>
+
+      <!-- Contact Info -->
+      <div class="footer-col" data-aos="fade-right">
+        <h4>Official Info</h4>
+        <p><strong>Head Office:</strong> 28 Muthuramalingapuram, 2nd Street, K. Pudur, Madurai-7.</p>
+        <p><strong>Email:</strong> mptravelsmadurai@gmail.com</p>
+        <p><strong>Phone:</strong> +91 9677519253, 6382073734</p>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <hr>
+    <div class="footer-bottom text-center">
+      <p>&copy; <span id="year"></span> MP Travels. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+<!-- ✅ WhatsApp Floating Button -->
+  <a href="https://wa.me/919677519253" class="whatsapp-float" target="_blank" title="Chat with us on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+<script>
+let c = init("canvas"),
+  w = (canvas.width = window.innerWidth),
+  h = (canvas.height = window.innerHeight);
+
+class firefly {
+  constructor() {
+    this.x = Math.random() * w;
+    this.y = Math.random() * h;
+    this.s = Math.random() * 2;
+    this.ang = Math.random() * 2 * Math.PI;
+    this.v = (this.s * this.s) / 4;
+  }
+  move() {
+    this.x += this.v * Math.cos(this.ang);
+    this.y += this.v * Math.sin(this.ang);
+    this.ang += Math.random() * (20 * Math.PI / 180) - (10 * Math.PI / 180);
+  }
+  show() {
+    c.beginPath();
+    c.arc(this.x, this.y, this.s, 0, 2 * Math.PI);
+    c.fillStyle = "#fddba3";
+    c.shadowBlur = 8;      /* soft glow effect */
+    c.shadowColor = "#fddba3";
+    c.fill();
+  }
+}
+
+let f = [];
+
+function draw() {
+  if (f.length < 100) {
+    for (let j = 0; j < 10; j++) f.push(new firefly());
+  }
+  for (let i = 0; i < f.length; i++) {
+    f[i].move();
+    f[i].show();
+    if (f[i].x < 0 || f[i].x > w || f[i].y < 0 || f[i].y > h) {
+      f.splice(i, 1);
+    }
+  }
+}
+
+function init(elemid) {
+  let canvas = document.getElementById(elemid),
+    c = canvas.getContext("2d");
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+  return c;
+}
+
+window.requestAnimFrame = (function() {
+  return (
+    window.requestAnimationFrame ||
+    window.webkitRequestAnimationFrame ||
+    window.mozRequestAnimationFrame ||
+    function(callback) {
+      window.setTimeout(callback, 1000 / 60);
+    }
+  );
+})();
+
+function loop() {
+  window.requestAnimFrame(loop);
+  c.clearRect(0, 0, w, h);
+  draw();
+}
+
+window.addEventListener("resize", function() {
+  w = canvas.width = window.innerWidth;
+  h = canvas.height = window.innerHeight;
+});
+
+loop();
+</script>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/index.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+        AOS.init({
+            duration: 1000, // animation duration in ms
+            offset: 100, // offset (in px) from the original trigger point
+            once: true, // whether animation should happen only once
+        });
+    </script>
+</body>
+</html>

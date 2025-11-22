@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TravelMate - Italy</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="packages.css"/>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  <style>
+    .place-img { height: 160px; object-fit: cover; border-radius: 8px; }
+    .package-card { margin-bottom: 30px; }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <div>
+    <img src="images/mp-logo.png" alt="TravelMate Logo" class="logo img-fluid me-2">
+    <a class="navbar-brand" href="#">MP Travels</a></div>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link " href="index.php">Home</a></li>
+
+        <!-- Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link active" href="packages.php">Packages</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="india.html">India</a></li>
+            <li><a class="dropdown-item" href="switzerland.html">Switzerland</a></li>
+            <li><a class="dropdown-item" href="maldives.html">Maldives</a></li>
+            <li><a class="dropdown-item" href="dubai.html">Dubai</a></li>
+            <li><a class="dropdown-item" href="thailand.html">Thailand</a></li>
+            <li><a class="dropdown-item" href="singapore.html">Singapore</a></li>
+            <li><a class="dropdown-item" href="paris.html">Paris</a></li>
+            <li><a class="dropdown-item" href="italy.html">Italy</a></li>
+            <li><a class="dropdown-item" href="london.html">London</a></li>
+            <li><a class="dropdown-item" href="usa.html">USA</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.php">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.php">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <!-- Hero -->
+  <header class="packages-hero text-white text-center d-flex align-items-center"
+          style="background-image:url('images/italy_hero.jpg');">
+          <!-- Firefly animation background -->
+  <canvas id="canvas"></canvas>
+    <div class="container">
+      <h1 class="display-4" data-aos="fade-up">Discover Italy</h1>
+      <p class="lead" data-aos="fade-up">Rome, Venice, Florence & timeless beauty.</p>
+    </div>
+  </header>
+
+  <!-- Italy Packages -->
+<section class="py-5">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- Rome Highlights Card -->
+<div class="col-md-4" data-aos="flip-left">
+  <div class="card package-card">
+    <img src="images/rome.webp" class="card-img-top" alt="Rome Highlights">
+    <div class="card-body">
+      <h5 class="card-title">Rome Highlights</h5>
+      <p class="card-text">Colosseum, Trevi Fountain & ancient Roman wonders.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#romeModal">
+        View Plan
+      </button>
+    </div>
+  </div>
+</div>
+<!-- Rome Highlights Modal -->
+<div class="modal fade" id="romeModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Rome Highlights – Tour Itinerary</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <!-- Rome Slideshow -->
+        <div id="romeCarousel"
+             class="carousel slide"
+             data-bs-ride="carousel"
+             data-bs-interval="2500"
+             data-bs-pause="hover">
+
+          <div class="carousel-inner">
+
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+              <img src="images/colosseum.jpg" class="d-block w-100" alt="Colosseum Rome">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Colosseum</h5>
+                <p>Iconic ancient amphitheatre & symbol of Rome.</p>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+              <img src="images/Trevi Fountain.jpg" class="d-block w-100" alt="Trevi Fountain Rome">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Trevi Fountain</h5>
+                <p>World-famous baroque fountain — make a wish!</p>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+              <img src="images/Pantheon.jpg" class="d-block w-100" alt="Pantheon Rome">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Pantheon</h5>
+                <p>Ancient Roman temple with a giant open dome.</p>
+              </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="carousel-item">
+              <img src="images/Roman Forum.jpg" class="d-block w-100" alt="Roman Forum Rome">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Roman Forum</h5>
+                <p>Ruins of ancient Rome’s political & social center.</p>
+              </div>
+            </div>
+
+            <!-- Slide 5 -->
+            <div class="carousel-item">
+              <img src="images/Spanish Steps.jpg" class="d-block w-100" alt="Spanish Steps Rome">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Spanish Steps</h5>
+                <p>Popular landmark connecting Piazza di Spagna & Trinità dei Monti.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#romeCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+
+          <button class="carousel-control-next" type="button" data-bs-target="#romeCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+
+        <!-- Rome Itinerary -->
+        <div class="mt-4">
+          <h5>📅 1 Day Rome Highlights Tour Plan</h5>
+          <ul>
+            <li><strong>Morning:</strong> Colosseum → Roman Forum → Palatine Hill</li>
+            <li><strong>Afternoon:</strong> Pantheon → Piazza Navona (Lunch)</li>
+            <li><strong>Evening:</strong> Trevi Fountain → Spanish Steps</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="modal-footer d-flex justify-content-between">
+
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+
+        <button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#romeMoreDetails">
+          More Details
+        </button>
+
+      </div>
+
+      <!-- More Details Section -->
+      <div class="collapse p-3 border-top" id="romeMoreDetails">
+        <h6>Contact Us for More Information</h6>
+        <p>
+          📞 Phone: +91 9677519253, 6382073734 <br>
+          📧 Email: mptravelsmadurai@gmail.com<br>
+          
+        </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  #romeCarousel .carousel-item img {
+    height: 380px;
+    width: 100%;
+    object-fit: cover;
+  }
+</style>
+
+     <!-- Venice Experience Card -->
+<div class="col-md-4" data-aos="flip-left">
+  <div class="card package-card">
+    <img src="images/venice.jpg" class="card-img-top" alt="Venice Experience">
+    <div class="card-body">
+      <h5 class="card-title">Venice Experience</h5>
+      <p class="card-text">Romantic canals, gondola rides & historic Venice beauty.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#veniceModal">
+        View Plan
+      </button>
+    </div>
+  </div>
+</div>
+<!-- Venice Experience Modal -->
+<div class="modal fade" id="veniceModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Venice Experience – Tour Itinerary</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <!-- Venice Slideshow -->
+        <div id="veniceCarousel"
+             class="carousel slide"
+             data-bs-ride="carousel"
+             data-bs-interval="2500"
+             data-bs-pause="hover">
+
+          <div class="carousel-inner">
+
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+              <img src="images/Gondola Ride.jpg" class="d-block w-100" alt="Gondola Ride Venice">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Gondola Ride</h5>
+                <p>Classic Venetian gondola ride through narrow canals.</p>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+              <img src="images/St. Mark’s Square.jpg" class="d-block w-100" alt="St. Mark’s Square Venice">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>St. Mark’s Square</h5>
+                <p>Main Venetian square with basilica & clock tower.</p>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+              <img src="images/Rialto Bridge.jpg" class="d-block w-100" alt="Rialto Bridge Venice">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Rialto Bridge</h5>
+                <p>Famous stone bridge overlooking the Grand Canal.</p>
+              </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="carousel-item">
+              <img src="images/Grand Canal.jpg" class="d-block w-100" alt="Grand Canal Venice">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Grand Canal</h5>
+                <p>Iconic waterway lined with palaces & historic buildings.</p>
+              </div>
+            </div>
+
+            <!-- Slide 5 -->
+            <div class="carousel-item">
+              <img src="images/Burano Island.jpg" class="d-block w-100" alt="Burano Island Venice">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Burano Island</h5>
+                <p>Colorful fisherman houses & lace-making village.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#veniceCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+
+          <button class="carousel-control-next" type="button" data-bs-target="#veniceCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+
+        </div>
+
+        <!-- Venice Itinerary -->
+        <div class="mt-4">
+          <h5>📅 1 Day Venice Experience Plan</h5>
+          <ul>
+            <li><strong>Morning:</strong> Grand Canal boat ride → Rialto Bridge</li>
+            <li><strong>Afternoon:</strong> St. Mark’s Square → St. Mark’s Basilica → Coffee at café</li>
+            <li><strong>Evening:</strong> Gondola ride → Explore alleys → Burano (optional)</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="modal-footer d-flex justify-content-between">
+
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+
+        <button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#veniceMoreDetails">
+          More Details
+        </button>
+
+      </div>
+
+      <!-- More Details Section -->
+      <div class="collapse p-3 border-top" id="veniceMoreDetails">
+        <h6>Contact Us for More Information</h6>
+        <p>
+          📞 Phone: +91 9677519253, 6382073734 <br>
+          📧 Email: mptravelsmadurai@gmail.com <br>
+          
+        </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  #veniceCarousel .carousel-item img {
+    height: 380px;
+    width: 100%;
+    object-fit: cover;
+  }
+</style>
+
+
+     <!-- Florence & Tuscany Card -->
+<div class="col-md-4" data-aos="flip-left">
+  <div class="card package-card">
+    <img src="images/florence.jpg" class="card-img-top" alt="Florence & Tuscany">
+    <div class="card-body">
+      <h5 class="card-title">Florence & Tuscany</h5>
+      <p class="card-text">Art, architecture & rolling Tuscan vineyards.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#florenceModal">
+        View Plan
+      </button>
+    </div>
+  </div>
+</div>
+<!-- Florence & Tuscany Modal -->
+<div class="modal fade" id="florenceModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Florence & Tuscany – Tour Itinerary</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <!-- Florence Carousel -->
+        <div id="florenceCarousel"
+             class="carousel slide"
+             data-bs-ride="carousel"
+             data-bs-interval="2500"
+             data-bs-pause="hover">
+
+          <div class="carousel-inner">
+
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+              <img src="images/Florence Cathedral (Duomo).jpg" class="d-block w-100" alt="Florence Duomo">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Florence Cathedral (Duomo)</h5>
+                <p>Iconic red dome & stunning Renaissance masterpiece.</p>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+              <img src="images/Ponte Vecchio.jpg" class="d-block w-100" alt="Ponte Vecchio Florence">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Ponte Vecchio</h5>
+                <p>Historic bridge with colorful shops & river views.</p>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+              <img src="images/Uffizi Gallery.jpg" class="d-block w-100" alt="Uffizi Gallery Florence">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Uffizi Gallery</h5>
+                <p>World-famous art museum — Michelangelo, Da Vinci & Botticelli.</p>
+              </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="carousel-item">
+              <img src="images/Tuscany Countryside.jpg" class="d-block w-100" alt="Tuscany Landscape">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Tuscany Countryside</h5>
+                <p>Rolling hills, vineyards & scenic farmhouses.</p>
+              </div>
+            </div>
+
+            <!-- Slide 5 -->
+            <div class="carousel-item">
+              <img src="images/Wine Tasting.jpg" class="d-block w-100" alt="Tuscany Wine Tasting">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Wine Tasting</h5>
+                <p>Chianti region wineries with premium tastings.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#florenceCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+
+          <button class="carousel-control-next" type="button" data-bs-target="#florenceCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+
+        </div>
+
+        <!-- Itinerary -->
+        <div class="mt-4">
+          <h5>📅 2 Days Florence & Tuscany Plan</h5>
+          <ul>
+            <li><strong>Day 1 – Florence:</strong> Duomo → Uffizi Gallery → Ponte Vecchio → City Walk</li>
+            <li><strong>Day 2 – Tuscany:</strong> Countryside Tour → Vineyards → Wine Tasting → Scenic Photos</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="modal-footer d-flex justify-content-between">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+
+        <button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#florenceMoreDetails">
+          More Details
+        </button>
+      </div>
+
+      <!-- More Details -->
+      <div class="collapse p-3 border-top" id="florenceMoreDetails">
+        <h6>Contact Us for More Information</h6>
+        <p>
+          📞 Phone: +91 9677519253, 6382073734 <br>
+          📧 Email: mptravelsmadurai@gmail.com <br>
+         
+        </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  #florenceCarousel .carousel-item img {
+    height: 380px;
+    width: 100%;
+    object-fit: cover;
+  }
+</style>
+<!-- Amalfi Coast Getaway Card -->
+<div class="col-md-4" data-aos="flip-left">
+  <div class="card package-card">
+    <img src="images/amalfi.webp" class="card-img-top" alt="Amalfi Coast Getaway">
+    <div class="card-body">
+      <h5 class="card-title">Amalfi Coast Getaway</h5>
+      <p class="card-text">Cliffside towns, blue waters & breathtaking coastal drives.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#amalfiModal">
+        View Plan
+      </button>
+    </div>
+  </div>
+</div>
+<!-- Amalfi Coast Modal -->
+<div class="modal fade" id="amalfiModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Amalfi Coast Getaway – Tour Itinerary</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <!-- Amalfi Slideshow -->
+        <div id="amalfiCarousel"
+             class="carousel slide"
+             data-bs-ride="carousel"
+             data-bs-interval="2500"
+             data-bs-pause="hover">
+
+          <div class="carousel-inner">
+
+            <!-- Slide 1: Positano -->
+            <div class="carousel-item active">
+              <img src="images/positano.jpg" class="d-block w-100" alt="Positano Amalfi Coast">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Positano</h5>
+                <p>Beautiful cliffside village with pastel-colored houses.</p>
+              </div>
+            </div>
+
+            <!-- Slide 2: Amalfi Town -->
+            <div class="carousel-item">
+              <img src="images/Amalfi Town.jpg" class="d-block w-100" alt="Amalfi Town">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Amalfi Town</h5>
+                <p>Historic seaside town with cathedral & cafes.</p>
+              </div>
+            </div>
+
+            <!-- Slide 3: Ravello -->
+            <div class="carousel-item">
+              <img src="images/Ravello.jpg" class="d-block w-100" alt="Ravello Amalfi">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Ravello</h5>
+                <p>Hilltop gardens & dramatic sea cliffs.</p>
+              </div>
+            </div>
+
+            <!-- Slide 4: Coastal Drive -->
+            <div class="carousel-item">
+              <img src="images/Scenic Coastal Drive.jpg" class="d-block w-100" alt="Amalfi Coastal Drive">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Scenic Coastal Drive</h5>
+                <p>World-famous drive overlooking turquoise waters.</p>
+              </div>
+            </div>
+
+            <!-- Slide 5: Boat Tour -->
+            <div class="carousel-item">
+              <img src="images/amalfi_boat.jpg" class="d-block w-100" alt="Amalfi Coast Boat Tour">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Boat Tour</h5>
+                <p>Explore caves, beaches & hidden sea spots.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#amalfiCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#amalfiCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+
+        </div>
+
+        <!-- Itinerary Section -->
+        <div class="mt-4">
+          <h5>📅 2 Days Amalfi Coast Getaway Plan</h5>
+          <ul>
+            <li><strong>Day 1:</strong> Positano → Amalfi Town → Beach Time</li>
+            <li><strong>Day 2:</strong> Ravello → Gardens → Coastal Drive → Boat Tour</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="modal-footer d-flex justify-content-between">
+
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+
+        <button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#amalfiMoreDetails">
+          More Details
+        </button>
+
+      </div>
+
+      <!-- More Details Section -->
+      <div class="collapse p-3 border-top" id="amalfiMoreDetails">
+        <h6>Contact Us for More Information</h6>
+        <p>
+          📞 Phone: +91 9677519253, 6382073734<br>
+          📧 Email: mptravelsmadurai@gmail.com<br>
+          
+        </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  #amalfiCarousel .carousel-item img {
+    height: 380px;
+    width: 100%;
+    object-fit: cover;
+  }
+</style>
+
+
+    </div>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-row">
+      <!-- Logo & Description -->
+      <div class="footer-col" data-aos="fade-right">
+        <img src="images/mp-logo.png" alt="mp Travels" class="footer-logo">
+        <p>Best Travel, Tours and Car Services in South India. We offer special packages.</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <!-- Information Links -->
+        <div class="footer-col" data-aos="fade-right">
+          <h4>Information</h4>
+          <ul>
+            <li><a href="index.php">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="packages.php">Packages</a></li>
+            <li><a href="contact.php">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Packages Links -->
+        <div class="footer-col" data-aos="fade-right">
+          <h4>Popular Packages</h4>
+          <ul>
+            <li><a href="maldives.html">Maldives</a></li>
+            <li><a href="paris.html">Paris</a></li>
+            <li><a href="dubai.html">Dubai</a></li>
+            <li><a href="india.html">India</a></li>
+          </ul>
+        </div>
+
+      <!-- Contact Info -->
+      <div class="footer-col" data-aos="fade-right">
+        <h4>Official Info</h4>
+        <p><strong>Head Office:</strong> 28 Muthuramalingapuram, 2nd Street, K. Pudur, Madurai-7.</p>
+        <p><strong>Email:</strong> mptravelsmadurai@gmail.com</p>
+        <p><strong>Phone:</strong> +91 9677519253, 6382073734</p>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <hr>
+    <div class="footer-bottom text-center">
+      <p>&copy; <span id="year"></span> MP Travels. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+<!-- ✅ WhatsApp Floating Button -->
+  <a href="https://wa.me/919677519253" class="whatsapp-float" target="_blank" title="Chat with us on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+<script>
+let c = init("canvas"),
+  w = (canvas.width = window.innerWidth),
+  h = (canvas.height = window.innerHeight);
+
+class firefly {
+  constructor() {
+    this.x = Math.random() * w;
+    this.y = Math.random() * h;
+    this.s = Math.random() * 2;
+    this.ang = Math.random() * 2 * Math.PI;
+    this.v = (this.s * this.s) / 4;
+  }
+  move() {
+    this.x += this.v * Math.cos(this.ang);
+    this.y += this.v * Math.sin(this.ang);
+    this.ang += Math.random() * (20 * Math.PI / 180) - (10 * Math.PI / 180);
+  }
+  show() {
+    c.beginPath();
+    c.arc(this.x, this.y, this.s, 0, 2 * Math.PI);
+    c.fillStyle = "#fddba3";
+    c.shadowBlur = 8;      /* soft glow effect */
+    c.shadowColor = "#fddba3";
+    c.fill();
+  }
+}
+
+let f = [];
+
+function draw() {
+  if (f.length < 100) {
+    for (let j = 0; j < 10; j++) f.push(new firefly());
+  }
+  for (let i = 0; i < f.length; i++) {
+    f[i].move();
+    f[i].show();
+    if (f[i].x < 0 || f[i].x > w || f[i].y < 0 || f[i].y > h) {
+      f.splice(i, 1);
+    }
+  }
+}
+
+function init(elemid) {
+  let canvas = document.getElementById(elemid),
+    c = canvas.getContext("2d");
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+  return c;
+}
+
+window.requestAnimFrame = (function() {
+  return (
+    window.requestAnimationFrame ||
+    window.webkitRequestAnimationFrame ||
+    window.mozRequestAnimationFrame ||
+    function(callback) {
+      window.setTimeout(callback, 1000 / 60);
+    }
+  );
+})();
+
+function loop() {
+  window.requestAnimFrame(loop);
+  c.clearRect(0, 0, w, h);
+  draw();
+}
+
+window.addEventListener("resize", function() {
+  w = canvas.width = window.innerWidth;
+  h = canvas.height = window.innerHeight;
+});
+
+loop();
+</script>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/index.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+        AOS.init({
+            duration: 1000, // animation duration in ms
+            offset: 100, // offset (in px) from the original trigger point
+            once: true, // whether animation should happen only once
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TravelMate - Thailand</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="packages.css">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  <style>
+    .place-img { height: 160px; object-fit: cover; border-radius: 8px; }
+    .package-card { margin-bottom: 30px; }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <div>
+    <img src="images/mp-logo.png" alt="TravelMate Logo" class="logo img-fluid me-2">
+    <a class="navbar-brand" href="#">MP Travels</a></div>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link " href="index.php">Home</a></li>
+
+        <!-- Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link active" href="packages.php">Packages</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="india.html">India</a></li>
+            <li><a class="dropdown-item" href="switzerland.html">Switzerland</a></li>
+            <li><a class="dropdown-item" href="maldives.html">Maldives</a></li>
+            <li><a class="dropdown-item" href="dubai.html">Dubai</a></li>
+            <li><a class="dropdown-item" href="thailand.html">Thailand</a></li>
+            <li><a class="dropdown-item" href="singapore.html">Singapore</a></li>
+            <li><a class="dropdown-item" href="paris.html">Paris</a></li>
+            <li><a class="dropdown-item" href="italy.html">Italy</a></li>
+            <li><a class="dropdown-item" href="london">London</a></li>
+            <li><a class="dropdown-item" href="usa.html">USA</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.php">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.php">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <!-- Hero -->
+  <header class="packages-hero text-white text-center d-flex align-items-center"
+          style="background-image:url('images/thailand_hero.jpg');">
+          <!-- Firefly animation background -->
+  <canvas id="canvas"></canvas>
+    <div class="container">
+      <h1 class="display-4" data-aos="fade-up">Explore Thailand</h1>
+      <p class="lead" data-aos="fade-up">Temples, beaches, nightlife, and island adventures.</p>
+    </div>
+  </header>
+
+  <!-- Thailand Packages Section -->
+<section class="py-5">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- Bangkok Card -->
+<div class="col-md-4" data-aos="flip-left">
+  <div class="card package-card">
+    <img src="images/bangkok.webp" class="card-img-top" alt="Bangkok">
+    <div class="card-body">
+      <h5 class="card-title">Bangkok</h5>
+      <p class="card-text">Temples, street markets & vibrant nightlife.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#bangkokModal">
+        View Plan
+      </button>
+    </div>
+  </div>
+</div>
+<!-- Bangkok Modal -->
+<div class="modal fade" id="bangkokModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Bangkok Tour Itinerary</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <!-- Bangkok Slideshow -->
+        <div id="bangkokCarousel"
+             class="carousel slide"
+             data-bs-ride="carousel"
+             data-bs-interval="2500"
+             data-bs-pause="hover">
+
+          <div class="carousel-inner">
+
+            <!-- Slide 1: Grand Palace -->
+            <div class="carousel-item active">
+              <img src="images/Grand Palace.jpg" class="d-block w-100" alt="Grand Palace Bangkok">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Grand Palace</h5>
+                <p>Thailand’s most iconic royal landmark.</p>
+              </div>
+            </div>
+
+            <!-- Slide 2: Wat Arun -->
+            <div class="carousel-item">
+              <img src="images/wat_arun.jpg" class="d-block w-100" alt="Wat Arun Bangkok">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Wat Arun</h5>
+                <p>Temple of Dawn located by the riverside.</p>
+              </div>
+            </div>
+
+            <!-- Slide 3: Floating Market -->
+            <div class="carousel-item">
+              <img src="images/Floating Market.jpg" class="d-block w-100" alt="Bangkok Floating Market">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Floating Market</h5>
+                <p>Traditional boats selling fruits, street food & souvenirs.</p>
+              </div>
+            </div>
+
+            <!-- Slide 4: Safari World -->
+            <div class="carousel-item">
+              <img src="images/Safari World.jpg" class="d-block w-100" alt="Safari World Bangkok">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Safari World</h5>
+                <p>Exciting zoo & marine park with animals & shows.</p>
+              </div>
+            </div>
+
+            <!-- Slide 5: MBK Mall -->
+            <div class="carousel-item">
+              <img src="images/MBK Shopping Mall.jpg" class="d-block w-100" alt="MBK Mall Bangkok">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>MBK Shopping Mall</h5>
+                <p>Famous shopping hub for fashion & Thai products.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#bangkokCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+
+          <button class="carousel-control-next" type="button" data-bs-target="#bangkokCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+
+        </div>
+
+        <!-- Bangkok Itinerary -->
+        <div class="mt-4">
+          <h5>📅 3 Days Bangkok Tour Plan</h5>
+          <ul>
+            <li><strong>Day 1:</strong> Grand Palace, Wat Arun, Local Market</li>
+            <li><strong>Day 2:</strong> Floating Market + Safari World</li>
+            <li><strong>Day 3:</strong> MBK Mall, Chinatown, Night Market</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="modal-footer d-flex justify-content-between">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+
+        <button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#bangkokMoreDetails">
+          More Details
+        </button>
+      </div>
+
+      <!-- More Details Section -->
+      <div class="collapse p-3 border-top" id="bangkokMoreDetails">
+        <h6>Contact Us for More Information</h6>
+        <p>
+          📞 Phone: +91 9677519253, 6382073734 <br>
+          📧 Email: mptravelsmadurai@gmail.com<br>
+          
+        </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  #bangkokCarousel .carousel-item img {
+    height: 380px;
+    width: 100%;
+    object-fit: cover;
+  }
+</style>
+
+
+   <!-- Phuket Card -->
+<div class="col-md-4" data-aos="flip-left">
+  <div class="card package-card">
+    <img src="images/phuket.jpg" class="card-img-top" alt="Phuket">
+    <div class="card-body">
+      <h5 class="card-title">Phuket</h5>
+      <p class="card-text">Beaches, islands, nightlife & tropical adventures.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#phuketModal">
+        View Plan
+      </button>
+    </div>
+  </div>
+</div>
+<!-- Phuket Modal -->
+<div class="modal fade" id="phuketModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Phuket Tour Itinerary</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <!-- Phuket Slideshow -->
+        <div id="phuketCarousel"
+             class="carousel slide"
+             data-bs-ride="carousel"
+             data-bs-interval="2500"
+             data-bs-pause="hover">
+
+          <div class="carousel-inner">
+
+            <!-- Slide 1: Patong Beach -->
+            <div class="carousel-item active">
+              <img src="images/Patong Beach.jpg" class="d-block w-100" alt="Patong Beach Phuket">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Patong Beach</h5>
+                <p>Famous beach known for nightlife & water activities.</p>
+              </div>
+            </div>
+
+            <!-- Slide 2: Phi Phi Island -->
+            <div class="carousel-item">
+              <img src="images/Phi Phi Island.jpg" class="d-block w-100" alt="Phi Phi Island Phuket">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Phi Phi Island</h5>
+                <p>Crystal clear waters, boat tours & snorkeling.</p>
+              </div>
+            </div>
+
+            <!-- Slide 3: Big Buddha -->
+            <div class="carousel-item">
+              <img src="images/Big Buddha.jpg" class="d-block w-100" alt="Big Buddha Phuket">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Big Buddha</h5>
+                <p>Iconic hilltop statue offering panoramic views.</p>
+              </div>
+            </div>
+
+            <!-- Slide 4: James Bond Island -->
+            <div class="carousel-item">
+              <img src="images/James Bond Island.jpg" class="d-block w-100" alt="James Bond Island Phuket">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>James Bond Island</h5>
+                <p>Famous rock formations & scenic boat tours.</p>
+              </div>
+            </div>
+
+            <!-- Slide 5: Old Phuket Town -->
+            <div class="carousel-item">
+              <img src="images/Old Phuket Town.jpg" class="d-block w-100" alt="Old Phuket Town">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Old Phuket Town</h5>
+                <p>Colorful Sino-Portuguese buildings & street markets.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#phuketCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+
+          <button class="carousel-control-next" type="button" data-bs-target="#phuketCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+
+        </div>
+
+        <!-- Phuket Itinerary -->
+        <div class="mt-4">
+          <h5>📅 3 Days Phuket Tour Plan</h5>
+          <ul>
+            <li><strong>Day 1:</strong> Patong Beach, Bangla Street, Night Market</li>
+            <li><strong>Day 2:</strong> Phi Phi Island Tour – Snorkeling + Lunch</li>
+            <li><strong>Day 3:</strong> Big Buddha, James Bond Island, Old Phuket Town</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="modal-footer d-flex justify-content-between">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+
+        <button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#phuketMoreDetails">
+          More Details
+        </button>
+      </div>
+
+      <!-- More Details Section -->
+      <div class="collapse p-3 border-top" id="phuketMoreDetails">
+        <h6>Contact Us for More Information</h6>
+        <p>
+          📞 Phone: +91 9677519253, 6382073734<br>
+          📧 Email: mptravelsmadurai@gmail.com <br>
+          
+        </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  #phuketCarousel .carousel-item img {
+    height: 380px;
+    width: 100%;
+    object-fit: cover;
+  }
+</style>
+
+<!-- Phi Phi Islands Card -->
+<div class="col-md-4" data-aos="flip-left">
+  <div class="card package-card">
+    <img src="images/phiphi.jpg" class="card-img-top" alt="Phi Phi Islands">
+    <div class="card-body">
+      <h5 class="card-title">Phi Phi Islands</h5>
+      <p class="card-text">Turquoise waters, cliffs, lagoons & boat tours.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#phiPhiModal">
+        View Plan
+      </button>
+    </div>
+  </div>
+</div>
+<!-- Phi Phi Islands Modal -->
+<div class="modal fade" id="phiPhiModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Phi Phi Islands Tour Itinerary</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <!-- Phi Phi Slideshow -->
+        <div id="phiPhiCarousel"
+             class="carousel slide"
+             data-bs-ride="carousel"
+             data-bs-interval="2500"
+             data-bs-pause="hover">
+
+          <div class="carousel-inner">
+
+            <!-- Slide 1: Maya Bay -->
+            <div class="carousel-item active">
+              <img src="images/Maya Bay.jpg" class="d-block w-100" alt="Maya Bay Phi Phi">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Maya Bay</h5>
+                <p>World-famous beach surrounded by cliffs.</p>
+              </div>
+            </div>
+
+            <!-- Slide 2: Phi Phi Leh Lagoon -->
+            <div class="carousel-item">
+              <img src="images/Pileh Lagoon.jpg" class="d-block w-100" alt="Phi Phi Lagoon">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Pileh Lagoon</h5>
+                <p>Emerald lagoon perfect for photos & swimming.</p>
+              </div>
+            </div>
+
+            <!-- Slide 3: Viking Cave -->
+            <div class="carousel-item">
+              <img src="images/Viking Cave.jpg" class="d-block w-100" alt="Viking Cave Phi Phi">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Viking Cave</h5>
+                <p>Historic cave famous for ancient wall paintings.</p>
+              </div>
+            </div>
+
+            <!-- Slide 4: Longtail Boat Ride -->
+            <div class="carousel-item">
+              <img src="images/Longtail Boat Ride.jpg" class="d-block w-100" alt="Longtail Boat Phi Phi">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Longtail Boat Ride</h5>
+                <p>Traditional Thai boat experience around the islands.</p>
+              </div>
+            </div>
+
+            <!-- Slide 5: Snorkeling -->
+            <div class="carousel-item">
+              <img src="images/snorkeling.webp" class="d-block w-100" alt="Snorkeling Phi Phi">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Snorkeling</h5>
+                <p>Explore coral reefs & colorful marine life.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#phiPhiCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+
+          <button class="carousel-control-next" type="button" data-bs-target="#phiPhiCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+
+        </div>
+
+        <!-- Phi Phi Itinerary -->
+        <div class="mt-4">
+          <h5>📅 1 Day Phi Phi Islands Tour Plan</h5>
+          <ul>
+            <li><strong>Morning:</strong> Speedboat Ride → Maya Bay → Pileh Lagoon</li>
+            <li><strong>Midday:</strong> Snorkeling at Coral Spots + Lunch</li>
+            <li><strong>Evening:</strong> Viking Cave → Monkey Beach → Return</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="modal-footer d-flex justify-content-between">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+
+        <button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#phiPhiMoreDetails">
+          More Details
+        </button>
+      </div>
+
+      <!-- More Details Section -->
+      <div class="collapse p-3 border-top" id="phiPhiMoreDetails">
+        <h6>Contact Us for More Information</h6>
+        <p>
+          📞 Phone: +91 9677519253, 6382073734<br>
+          📧 Email: mptravelsmadurai@gmail.com <br>
+         
+        </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  #phiPhiCarousel .carousel-item img {
+    height: 380px;
+    width: 100%;
+    object-fit: cover;
+  }
+</style>
+<!-- Chiang Mai Card -->
+<div class="col-md-4" data-aos="flip-left">
+  <div class="card package-card">
+    <img src="images/chiangmai.jpg" class="card-img-top" alt="Chiang Mai">
+    <div class="card-body">
+      <h5 class="card-title">Chiang Mai</h5>
+      <p class="card-text">Temples, mountains, elephants & northern Thai culture.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#chiangMaiModal">
+        View Plan
+      </button>
+    </div>
+  </div>
+</div>
+
+
+      <!-- Chiang Mai Modal -->
+<div class="modal fade" id="chiangMaiModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Chiang Mai Tour Itinerary</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <!-- Chiang Mai Slideshow -->
+        <div id="chiangMaiCarousel"
+             class="carousel slide"
+             data-bs-ride="carousel"
+             data-bs-interval="2500"
+             data-bs-pause="hover">
+
+          <div class="carousel-inner">
+
+            <!-- Slide 1: Doi Suthep Temple -->
+            <div class="carousel-item active">
+              <img src="images/Wat Phra That Doi Suthep.jpg" class="d-block w-100" alt="Doi Suthep Chiang Mai">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Wat Phra That Doi Suthep</h5>
+                <p>Famous hilltop temple with golden pagoda & views.</p>
+              </div>
+            </div>
+
+            <!-- Slide 2: Elephant Sanctuary -->
+            <div class="carousel-item">
+              <img src="images/Elephant Sanctuary.jpg" class="d-block w-100" alt="Elephant Sanctuary Chiang Mai">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Elephant Sanctuary</h5>
+                <p>Ethical elephant experience – feeding, bathing & walking.</p>
+              </div>
+            </div>
+
+            <!-- Slide 3: Chiang Mai Old City -->
+            <div class="carousel-item">
+              <img src="images/Old City Temples.jpg" class="d-block w-100" alt="Chiang Mai Old City">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Old City Temples</h5>
+                <p>Historic temples like Wat Chedi Luang & Wat Phra Singh.</p>
+              </div>
+            </div>
+
+            <!-- Slide 4: Night Market -->
+            <div class="carousel-item">
+              <img src="images/Night Bazaar.jpg" class="d-block w-100" alt="Chiang Mai Night Market">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Night Bazaar</h5>
+                <p>Street food, handicrafts & vibrant shopping.</p>
+              </div>
+            </div>
+
+            <!-- Slide 5: Doi Inthanon National Park -->
+            <div class="carousel-item">
+              <img src="images/Doi Inthanon National Park.jpg" class="d-block w-100" alt="Doi Inthanon Chiang Mai">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Doi Inthanon National Park</h5>
+                <p>Thailand’s highest peak with waterfalls & nature trails.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#chiangMaiCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+
+          <button class="carousel-control-next" type="button" data-bs-target="#chiangMaiCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+
+        </div>
+
+        <!-- Chiang Mai Itinerary -->
+        <div class="mt-4">
+          <h5>📅 3 Days Chiang Mai Tour Plan</h5>
+          <ul>
+            <li><strong>Day 1:</strong> Doi Suthep, Old City Temples, Local Markets</li>
+            <li><strong>Day 2:</strong> Elephant Sanctuary Experience</li>
+            <li><strong>Day 3:</strong> Doi Inthanon, Waterfalls, Nature Trails</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="modal-footer d-flex justify-content-between">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+
+        <button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#chiangMaiMoreDetails">
+          More Details
+        </button>
+      </div>
+
+      <!-- More Details Section -->
+      <div class="collapse p-3 border-top" id="chiangMaiMoreDetails">
+        <h6>Contact Us for More Information</h6>
+        <p>
+          📞 Phone: +91 9677519253, 6382073734 <br>
+          📧 Email: mptravelsmadurai@gmail.com <br>
+        
+        </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  #chiangMaiCarousel .carousel-item img {
+    height: 380px;
+    width: 100%;
+    object-fit: cover;
+  }
+</style>
+
+
+    </div><!-- /row -->
+  </div>
+</section>
+
+
+
+ <!-- Footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-row">
+      <!-- Logo & Description -->
+      <div class="footer-col" data-aos="fade-right">
+        <img src="images/mp-logo.png" alt="mp Travels" class="footer-logo">
+        <p>Best Travel, Tours and Car Services in South India. We offer special packages.</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <!-- Information Links -->
+        <div class="footer-col" data-aos="fade-right">
+          <h4>Information</h4>
+          <ul>
+            <li><a href="index.php">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="packages.php">Packages</a></li>
+            <li><a href="contact.php">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Packages Links -->
+        <div class="footer-col" data-aos="fade-right">
+          <h4>Popular Packages</h4>
+          <ul>
+            <li><a href="maldives.html">Maldives</a></li>
+            <li><a href="paris.html">Paris</a></li>
+            <li><a href="dubai.html">Dubai</a></li>
+            <li><a href="india.html">India</a></li>
+          </ul>
+        </div>
+
+      <!-- Contact Info -->
+      <div class="footer-col" data-aos="fade-right">
+        <h4>Official Info</h4>
+        <p><strong>Head Office:</strong> 28 Muthuramalingapuram, 2nd Street, K. Pudur, Madurai-7.</p>
+        <p><strong>Email:</strong> mptravelsmadurai@gmail.com</p>
+        <p><strong>Phone:</strong> +91 9677519253, 6382073734</p>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <hr>
+    <div class="footer-bottom text-center">
+      <p>&copy; <span id="year"></span> MP Travels. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+<!-- ✅ WhatsApp Floating Button -->
+  <a href="https://wa.me/919677519253" class="whatsapp-float" target="_blank" title="Chat with us on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+<script>
+let c = init("canvas"),
+  w = (canvas.width = window.innerWidth),
+  h = (canvas.height = window.innerHeight);
+
+class firefly {
+  constructor() {
+    this.x = Math.random() * w;
+    this.y = Math.random() * h;
+    this.s = Math.random() * 2;
+    this.ang = Math.random() * 2 * Math.PI;
+    this.v = (this.s * this.s) / 4;
+  }
+  move() {
+    this.x += this.v * Math.cos(this.ang);
+    this.y += this.v * Math.sin(this.ang);
+    this.ang += Math.random() * (20 * Math.PI / 180) - (10 * Math.PI / 180);
+  }
+  show() {
+    c.beginPath();
+    c.arc(this.x, this.y, this.s, 0, 2 * Math.PI);
+    c.fillStyle = "#fddba3";
+    c.shadowBlur = 8;      /* soft glow effect */
+    c.shadowColor = "#fddba3";
+    c.fill();
+  }
+}
+
+let f = [];
+
+function draw() {
+  if (f.length < 100) {
+    for (let j = 0; j < 10; j++) f.push(new firefly());
+  }
+  for (let i = 0; i < f.length; i++) {
+    f[i].move();
+    f[i].show();
+    if (f[i].x < 0 || f[i].x > w || f[i].y < 0 || f[i].y > h) {
+      f.splice(i, 1);
+    }
+  }
+}
+
+function init(elemid) {
+  let canvas = document.getElementById(elemid),
+    c = canvas.getContext("2d");
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+  return c;
+}
+
+window.requestAnimFrame = (function() {
+  return (
+    window.requestAnimationFrame ||
+    window.webkitRequestAnimationFrame ||
+    window.mozRequestAnimationFrame ||
+    function(callback) {
+      window.setTimeout(callback, 1000 / 60);
+    }
+  );
+})();
+
+function loop() {
+  window.requestAnimFrame(loop);
+  c.clearRect(0, 0, w, h);
+  draw();
+}
+
+window.addEventListener("resize", function() {
+  w = canvas.width = window.innerWidth;
+  h = canvas.height = window.innerHeight;
+});
+
+loop();
+</script>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/index.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+        AOS.init({
+            duration: 1000, // animation duration in ms
+            offset: 100, // offset (in px) from the original trigger point
+            once: true, // whether animation should happen only once
+        });
+    </script>
+</body>
+</html>

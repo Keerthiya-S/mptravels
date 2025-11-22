@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TravelMate - USA</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="packages.css">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  <style>
+    .place-img { height: 160px; object-fit: cover; border-radius: 8px; }
+    .package-card { margin-bottom: 30px; }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <div>
+    <img src="images/mp-logo.png" alt="TravelMate Logo" class="logo img-fluid me-2">
+    <a class="navbar-brand" href="#">MP Travels</a></div>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.php">Home</a></li>
+
+        <!-- Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link active" href="packages.php">Packages</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="india.html">India</a></li>
+            <li><a class="dropdown-item" href="switzerland.html">Switzerland</a></li>
+            <li><a class="dropdown-item" href="maldives.html">Maldives</a></li>
+            <li><a class="dropdown-item" href="dubai.html">Dubai</a></li>
+            <li><a class="dropdown-item" href="thailand.html">Thailand</a></li>
+            <li><a class="dropdown-item" href="singapore.html">Singapore</a></li>
+            <li><a class="dropdown-item" href="paris.html">Paris</a></li>
+            <li><a class="dropdown-item" href="italy.html">Italy</a></li>
+            <li><a class="dropdown-item" href="london">London</a></li>
+            <li><a class="dropdown-item" href="usa.html">USA</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.php">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.php">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <!-- Hero -->
+  <header class="packages-hero text-white text-center d-flex align-items-center"
+          style="background-image:url('images/usa_hero.jpg');">
+          <!-- Firefly animation background -->
+  <canvas id="canvas"></canvas>
+    <div class="container">
+      <h1 class="display-4" data-aos="fade-up">Discover USA</h1>
+      <p class="lead" data-aos="fade-up">New York, Los Angeles, Grand Canyon & more.</p>
+    </div>
+  </header>
+
+  <!-- USA Packages Section -->
+<section class="py-5">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- New York City Card -->
+<div class="col-md-4" data-aos="flip-left">
+  <div class="card package-card">
+    <img src="images/newyork.jpg" class="card-img-top" alt="New York City">
+    <div class="card-body">
+      <h5 class="card-title">New York City</h5>
+      <p class="card-text">Skyscrapers, Times Square lights & iconic landmarks.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#nycModal">
+        View Plan
+      </button>
+    </div>
+  </div>
+</div>
+<!-- New York City Modal -->
+<div class="modal fade" id="nycModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">New York City – Tour Itinerary</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <!-- NYC Slideshow -->
+        <div id="nycCarousel"
+             class="carousel slide"
+             data-bs-ride="carousel"
+             data-bs-interval="2500"
+             data-bs-pause="hover">
+
+          <div class="carousel-inner">
+
+            <!-- Slide 1: Times Square -->
+            <div class="carousel-item active">
+              <img src="images/timessquare.jpg" class="d-block w-100" alt="Times Square NYC">
+              <div class="carousel-caption bg-dark bg-opacity-50 rounded p-2">
+                <h5>Times Square</h5>
+                <p>Bright lights & the heart of NYC entertainment.</p>
+              </div>
+            </div>
+
+            <!-- Slide 2: Statue of Liberty -->
+            <div class="carousel-item">
+              <img src="images/Statue of Liberty.jpg" class="d-block w-100" alt="Statue of Liberty">
+              <div class="carousel-caption bg-dark bg-opacity-50 rounded p-2">
+                <h5>Statue of Liberty</h5>
+                <p>Famous symbol of freedom & NYC skyline views.</p>
+              </div>
+            </div>
+
+            <!-- Slide 3: Central Park -->
+            <div class="carousel-item">
+              <img src="images/Central Park.jpg" class="d-block w-100" alt="Central Park NYC">
+              <div class="carousel-caption bg-dark bg-opacity-50 rounded p-2">
+                <h5>Central Park</h5>
+                <p>Green oasis in the middle of Manhattan.</p>
+              </div>
+            </div>
+
+            <!-- Slide 4: Brooklyn Bridge -->
+            <div class="carousel-item">
+              <img src="images/Brooklyn Bridge.jpg" class="d-block w-100" alt="Brooklyn Bridge NYC">
+              <div class="carousel-caption bg-dark bg-opacity-50 rounded p-2">
+                <h5>Brooklyn Bridge</h5>
+                <p>Historic bridge with stunning city views.</p>
+              </div>
+            </div>
+
+            <!-- Slide 5: Empire State Building -->
+            <div class="carousel-item">
+              <img src="images/Empire State Building.jpg" class="d-block w-100" alt="Empire State Building NYC">
+              <div class="carousel-caption bg-dark bg-opacity-50 rounded p-2">
+                <h5>Empire State Building</h5>
+                <p>Observation deck with panoramic city views.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#nycCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#nycCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+
+        </div>
+
+        <!-- Itinerary -->
+        <div class="mt-4">
+          <h5>📅 2 Days NYC Tour Plan</h5>
+          <ul>
+            <li><strong>Day 1:</strong> Times Square → Central Park → Empire State Building</li>
+            <li><strong>Day 2:</strong> Statue of Liberty Cruise → Brooklyn Bridge Walk</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="modal-footer d-flex justify-content-between">
+
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+
+        <button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#nycMoreDetails">
+          More Details
+        </button>
+
+      </div>
+
+      <!-- More Details Section -->
+      <div class="collapse p-3 border-top" id="nycMoreDetails">
+        <h6>Contact Us for More Information</h6>
+        <p>
+          📞 Phone: +91 9677519253, 6382073734 <br>
+          📧 Email: mptravelsmadurai@gmail.com <br>
+        
+        </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  #nycCarousel .carousel-item img {
+    height: 380px;
+    width: 100%;
+    object-fit: cover;
+  }
+</style>
+
+
+      <!-- Los Angeles Card -->
+<div class="col-md-4" data-aos="flip-left">
+  <div class="card package-card">
+    <img src="images/losangeles.jpg" class="card-img-top" alt="Los Angeles">
+    <div class="card-body">
+      <h5 class="card-title">Los Angeles</h5>
+      <p class="card-text">Hollywood glamour, beaches & iconic cityscapes.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#laModal">
+        View Plan
+      </button>
+    </div>
+  </div>
+</div>
+<!-- Los Angeles Modal -->
+<div class="modal fade" id="laModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Los Angeles – Tour Itinerary</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <!-- LA Slideshow -->
+        <div id="laCarousel"
+             class="carousel slide"
+             data-bs-ride="carousel"
+             data-bs-interval="2500"
+             data-bs-pause="hover">
+
+          <div class="carousel-inner">
+
+            <!-- Slide 1: Hollywood Sign -->
+            <div class="carousel-item active">
+              <img src="images/Hollywood Sign.jpg" class="d-block w-100" alt="Hollywood Sign Los Angeles">
+              <div class="carousel-caption bg-dark bg-opacity-50 rounded p-2">
+                <h5>Hollywood Sign</h5>
+                <p>Legendary symbol overlooking the city.</p>
+              </div>
+            </div>
+
+            <!-- Slide 2: Hollywood Walk of Fame -->
+            <div class="carousel-item">
+              <img src="images/Hollywood Walk of Fame.jpg" class="d-block w-100" alt="Walk of Fame Los Angeles">
+              <div class="carousel-caption bg-dark bg-opacity-50 rounded p-2">
+                <h5>Hollywood Walk of Fame</h5>
+                <p>Stars honoring the biggest names in entertainment.</p>
+              </div>
+            </div>
+
+            <!-- Slide 3: Santa Monica Pier -->
+            <div class="carousel-item">
+              <img src="images/Santa Monica Pier.jpg" class="d-block w-100" alt="Santa Monica Pier">
+              <div class="carousel-caption bg-dark bg-opacity-50 rounded p-2">
+                <h5>Santa Monica Pier</h5>
+                <p>Beachfront rides, sunset views & fun activities.</p>
+              </div>
+            </div>
+
+            <!-- Slide 4: Griffith Observatory -->
+            <div class="carousel-item">
+              <img src="images/Griffith Observatory.jpg" class="d-block w-100" alt="Griffith Observatory LA">
+              <div class="carousel-caption bg-dark bg-opacity-50 rounded p-2">
+                <h5>Griffith Observatory</h5>
+                <p>Famous viewpoint for LA skyline & Hollywood Sign.</p>
+              </div>
+            </div>
+
+            <!-- Slide 5: Beverly Hills -->
+            <div class="carousel-item">
+              <img src="images/Beverly Hills.jpg" class="d-block w-100" alt="Beverly Hills LA">
+              <div class="carousel-caption bg-dark bg-opacity-50 rounded p-2">
+                <h5>Beverly Hills</h5>
+                <p>Luxury shopping, celebrity homes & palm-lined boulevards.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#laCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#laCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+
+        </div>
+
+        <!-- LA Itinerary -->
+        <div class="mt-4">
+          <h5>📅 2 Days Los Angeles Tour Plan</h5>
+          <ul>
+            <li><strong>Day 1:</strong> Hollywood Sign → Walk of Fame → Griffith Observatory</li>
+            <li><strong>Day 2:</strong> Santa Monica Beach & Pier → Beverly Hills → Rodeo Drive</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="modal-footer d-flex justify-content-between">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+
+        <button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#laMoreDetails">
+          More Details
+        </button>
+      </div>
+
+      <!-- More Details -->
+      <div class="collapse p-3 border-top" id="laMoreDetails">
+        <h6>Contact Us for More Information</h6>
+        <p>
+          📞 Phone: +91 9677519253, 6382073734 <br>
+          📧 Email: mptravelsmadurai@gmail.com <br>
+       
+        </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  #laCarousel .carousel-item img {
+    height: 380px;
+    width: 100%;
+    object-fit: cover;
+  }
+</style>
+
+<!-- Grand Canyon Card -->
+<div class="col-md-4" data-aos="flip-left">
+  <div class="card package-card">
+    <img src="images/grandcanyon.jpg" class="card-img-top" alt="Grand Canyon">
+    <div class="card-body">
+      <h5 class="card-title">Grand Canyon</h5>
+      <p class="card-text">Majestic cliffs, desert views & unforgettable landscapes.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#grandCanyonModal">
+        View Plan
+      </button>
+    </div>
+  </div>
+</div>
+<!-- Grand Canyon Modal -->
+<div class="modal fade" id="grandCanyonModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Grand Canyon – Tour Itinerary</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <!-- Grand Canyon Slideshow -->
+        <div id="grandCanyonCarousel"
+             class="carousel slide"
+             data-bs-ride="carousel"
+             data-bs-interval="2500"
+             data-bs-pause="hover">
+
+          <div class="carousel-inner">
+
+            <!-- Slide 1: South Rim -->
+            <div class="carousel-item active">
+              <img src="images/South Rim.jpg" class="d-block w-100" alt="South Rim Grand Canyon">
+              <div class="carousel-caption bg-dark bg-opacity-50 rounded p-2">
+                <h5>South Rim</h5>
+                <p>Most popular viewpoint with breathtaking panoramas.</p>
+              </div>
+            </div>
+
+            <!-- Slide 2: Horseshoe Bend -->
+            <div class="carousel-item">
+              <img src="images/Horseshoe Bend.jpg" class="d-block w-100" alt="Horseshoe Bend">
+              <div class="carousel-caption bg-dark bg-opacity-50 rounded p-2">
+                <h5>Horseshoe Bend</h5>
+                <p>Iconic bend of the Colorado River near Page, Arizona.</p>
+              </div>
+            </div>
+
+            <!-- Slide 3: Skywalk -->
+            <div class="carousel-item">
+              <img src="images/Glass Skywalk.jpg" class="d-block w-100" alt="Grand Canyon Skywalk">
+              <div class="carousel-caption bg-dark bg-opacity-50 rounded p-2">
+                <h5>Glass Skywalk</h5>
+                <p>Walk over the canyon on a thrilling glass bridge.</p>
+              </div>
+            </div>
+
+            <!-- Slide 4: Desert View Watchtower -->
+            <div class="carousel-item">
+              <img src="images/Desert View Watchtower.jpg" class="d-block w-100" alt="Desert View Watchtower">
+              <div class="carousel-caption bg-dark bg-opacity-50 rounded p-2">
+                <h5>Desert View Watchtower</h5>
+                <p>Pueblo-style tower offering 360° canyon views.</p>
+              </div>
+            </div>
+
+            <!-- Slide 5: Canyon Sunset -->
+            <div class="carousel-item">
+              <img src="images/Sunset Point.jpg" class="d-block w-100" alt="Grand Canyon Sunset">
+              <div class="carousel-caption bg-dark bg-opacity-50 rounded p-2">
+                <h5>Sunset Point</h5>
+                <p>Unforgettable colors at sunset over the canyon cliffs.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#grandCanyonCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+
+          <button class="carousel-control-next" type="button" data-bs-target="#grandCanyonCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+
+        </div>
+
+        <!-- Itinerary -->
+        <div class="mt-4">
+          <h5>📅 1 Day Grand Canyon Tour Plan</h5>
+          <ul>
+            <li><strong>Morning:</strong> South Rim → Mather Point → Visitor Center</li>
+            <li><strong>Afternoon:</strong> Skywalk Experience → Desert View Watchtower</li>
+            <li><strong>Evening:</strong> Horseshoe Bend → Sunset at the Canyon</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="modal-footer d-flex justify-content-between">
+
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+
+        <button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#grandCanyonMoreDetails">
+          More Details
+        </button>
+
+      </div>
+
+      <!-- More Details -->
+      <div class="collapse p-3 border-top" id="grandCanyonMoreDetails">
+        <h6>Contact Us for More Information</h6>
+        <p>
+          📞 Phone: +91 9677519253, 6382073734 <br>
+          📧 Email: mptravelsmadurai@gmail.com<br>
+          
+        </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  #grandCanyonCarousel .carousel-item img {
+    height: 380px;
+    width: 100%;
+    object-fit: cover;
+  }
+</style>
+
+
+    </div><!-- /row -->
+  </div>
+</section>
+
+
+
+
+  <!-- Footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-row">
+      <!-- Logo & Description -->
+      <div class="footer-col" data-aos="fade-right">
+        <img src="images/mp-logo.png" alt="mp Travels" class="footer-logo">
+        <p>Best Travel, Tours and Car Services in South India. We offer special packages.</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <!-- Information Links -->
+        <div class="footer-col" data-aos="fade-right">
+          <h4>Information</h4>
+          <ul>
+            <li><a href="index.php">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="packages.php">Packages</a></li>
+            <li><a href="contact.php">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Packages Links -->
+        <div class="footer-col" data-aos="fade-right">
+          <h4>Popular Packages</h4>
+          <ul>
+            <li><a href="maldives.html">Maldives</a></li>
+            <li><a href="paris.html">Paris</a></li>
+            <li><a href="dubai.html">Dubai</a></li>
+            <li><a href="india.html">India</a></li>
+          </ul>
+        </div>
+
+      <!-- Contact Info -->
+      <div class="footer-col" data-aos="fade-right">
+        <h4>Official Info</h4>
+        <p><strong>Head Office:</strong> 28 Muthuramalingapuram, 2nd Street, K. Pudur, Madurai-7.</p>
+        <p><strong>Email:</strong> mptravelsmadurai@gmail.com</p>
+        <p><strong>Phone:</strong> +91 9677519253, 6382073734</p>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <hr>
+    <div class="footer-bottom text-center">
+      <p>&copy; <span id="year"></span> MP Travels. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+<!-- ✅ WhatsApp Floating Button -->
+  <a href="https://wa.me/919677519253" class="whatsapp-float" target="_blank" title="Chat with us on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+<script>
+let c = init("canvas"),
+  w = (canvas.width = window.innerWidth),
+  h = (canvas.height = window.innerHeight);
+
+class firefly {
+  constructor() {
+    this.x = Math.random() * w;
+    this.y = Math.random() * h;
+    this.s = Math.random() * 2;
+    this.ang = Math.random() * 2 * Math.PI;
+    this.v = (this.s * this.s) / 4;
+  }
+  move() {
+    this.x += this.v * Math.cos(this.ang);
+    this.y += this.v * Math.sin(this.ang);
+    this.ang += Math.random() * (20 * Math.PI / 180) - (10 * Math.PI / 180);
+  }
+  show() {
+    c.beginPath();
+    c.arc(this.x, this.y, this.s, 0, 2 * Math.PI);
+    c.fillStyle = "#fddba3";
+    c.shadowBlur = 8;      /* soft glow effect */
+    c.shadowColor = "#fddba3";
+    c.fill();
+  }
+}
+
+let f = [];
+
+function draw() {
+  if (f.length < 100) {
+    for (let j = 0; j < 10; j++) f.push(new firefly());
+  }
+  for (let i = 0; i < f.length; i++) {
+    f[i].move();
+    f[i].show();
+    if (f[i].x < 0 || f[i].x > w || f[i].y < 0 || f[i].y > h) {
+      f.splice(i, 1);
+    }
+  }
+}
+
+function init(elemid) {
+  let canvas = document.getElementById(elemid),
+    c = canvas.getContext("2d");
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+  return c;
+}
+
+window.requestAnimFrame = (function() {
+  return (
+    window.requestAnimationFrame ||
+    window.webkitRequestAnimationFrame ||
+    window.mozRequestAnimationFrame ||
+    function(callback) {
+      window.setTimeout(callback, 1000 / 60);
+    }
+  );
+})();
+
+function loop() {
+  window.requestAnimFrame(loop);
+  c.clearRect(0, 0, w, h);
+  draw();
+}
+
+window.addEventListener("resize", function() {
+  w = canvas.width = window.innerWidth;
+  h = canvas.height = window.innerHeight;
+});
+
+loop();
+</script>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/index.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+        AOS.init({
+            duration: 1000, // animation duration in ms
+            offset: 100, // offset (in px) from the original trigger point
+            once: true, // whether animation should happen only once
+        });
+    </script>
+</body>
+</html>

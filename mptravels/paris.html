@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TravelMate - Paris</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="packages.css">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  <style>
+    .place-img { height: 160px; object-fit: cover; border-radius: 8px; }
+    .package-card { margin-bottom: 30px; }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <div>
+    <img src="images/mp-logo.png" alt="TravelMate Logo" class="logo img-fluid me-2">
+    <a class="navbar-brand" href="#">MP Travels</a></div>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link " href="index.php">Home</a></li>
+
+        <!-- Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link active" href="packages.php">Packages</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="india.html">India</a></li>
+            <li><a class="dropdown-item" href="switzerland.html">Switzerland</a></li>
+            <li><a class="dropdown-item" href="maldives.html">Maldives</a></li>
+            <li><a class="dropdown-item" href="dubai.html">Dubai</a></li>
+            <li><a class="dropdown-item" href="thailand.html">Thailand</a></li>
+            <li><a class="dropdown-item" href="singapore.html">Singapore</a></li>
+            <li><a class="dropdown-item" href="paris.html">Paris</a></li>
+            <li><a class="dropdown-item" href="italy.html">Italy</a></li>
+            <li><a class="dropdown-item" href="london.html">London</a></li>
+            <li><a class="dropdown-item" href="usa.html">USA</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.php">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.php">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+  <!-- Hero -->
+  <header class="packages-hero text-white text-center d-flex align-items-center"
+          style="background-image:url('images/paris_hero.jpg');">
+          <!-- Firefly animation background -->
+  <canvas id="canvas"></canvas>
+    <div class="container">
+      <h1 class="display-4" data-aos="fade-up">Discover Paris</h1>
+      <p class="lead" data-aos="fade-up">Eiffel Tower, Louvre, Seine River & timeless romance.</p>
+    </div>
+  </header>
+
+  <!-- Paris Packages Section -->
+<section class="py-5">
+  <div class="container">
+    <div class="row g-4">
+
+      <!-- Eiffel Tower & Seine River Card -->
+<div class="col-md-4" data-aos="flip-left">
+  <div class="card package-card">
+    <img src="images/eiffel.jpg" class="card-img-top" alt="Eiffel Tower & Seine River">
+    <div class="card-body">
+      <h5 class="card-title">Eiffel Tower & Seine River</h5>
+      <p class="card-text">Paris skyline views & romantic river cruise.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#parisModal">
+        View Plan
+      </button>
+    </div>
+  </div>
+</div>
+<!-- Paris Modal -->
+<div class="modal fade" id="parisModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Eiffel Tower & Seine River Tour Itinerary</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <!-- Slideshow -->
+        <div id="parisCarousel"
+             class="carousel slide"
+             data-bs-ride="carousel"
+             data-bs-interval="2500"
+             data-bs-pause="hover">
+
+          <div class="carousel-inner">
+
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+              <img src="images/eiffel_night.jpg" class="d-block w-100" alt="Eiffel Tower Night">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Eiffel Tower at Night</h5>
+                <p>Sparkling lights & beautiful Paris skyline.</p>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+              <img src="images/seine_cruise.jpg" class="d-block w-100" alt="Seine River Cruise">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Seine River Cruise</h5>
+                <p>Romantic boat ride with iconic Paris views.</p>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+              <img src="images/Eiffel Tower.jpg" class="d-block w-100" alt="Eiffel Tower Day">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Eiffel Tower</h5>
+                <p>Visit the top of the most famous landmark in Paris.</p>
+              </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="carousel-item">
+              <img src="images/Paris Bridges.jpg" class="d-block w-100" alt="Paris Bridges">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Paris Bridges</h5>
+                <p>Iconic river bridges like Pont Alexandre III.</p>
+              </div>
+            </div>
+
+            <!-- Slide 5 -->
+            <div class="carousel-item">
+              <img src="images/City View.jpg" class="d-block w-100" alt="Paris View">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>City View</h5>
+                <p>Panoramic view of Paris from Eiffel Tower.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#parisCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#parisCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+
+        </div>
+
+        <!-- Itinerary -->
+        <div class="mt-4">
+          <h5>📅 2 Days Paris Tour Plan</h5>
+          <ul>
+            <li><strong>Day 1:</strong> Eiffel Tower Visit → Top View → Photoshoot</li>
+            <li><strong>Day 2:</strong> Seine River Cruise → Paris Bridges → Evening Walk</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="modal-footer d-flex justify-content-between">
+
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+
+        <button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#parisMoreDetails">
+          More Details
+        </button>
+
+      </div>
+
+      <!-- More Details Section -->
+      <div class="collapse p-3 border-top" id="parisMoreDetails">
+        <h6>Contact Us for More Information</h6>
+        <p>
+          📞 Phone: +91 9677519253, 6382073734 <br>
+          📧 Email: mptravelsmadurai@gmail.com<br>
+          
+        </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  #parisCarousel .carousel-item img {
+    height: 380px;
+    width: 100%;
+    object-fit: cover;
+  }
+</style>
+
+
+    <!-- Louvre Card -->
+<div class="col-md-4" data-aos="flip-left">
+  <div class="card package-card">
+    <img src="images/louvre.jpg" class="card-img-top" alt="Louvre Museum">
+    <div class="card-body">
+      <h5 class="card-title">The Louvre</h5>
+      <p class="card-text">World's largest art museum — Mona Lisa, masterpieces & galleries.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#louvreModal">
+        View Plan
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Louvre Modal -->
+<div class="modal fade" id="louvreModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">The Louvre – Itinerary & Highlights</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <!-- Louvre Carousel -->
+        <div id="louvreCarousel"
+             class="carousel slide"
+             data-bs-ride="carousel"
+             data-bs-interval="2500"
+             data-bs-pause="hover">
+
+          <div class="carousel-inner">
+
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+              <img src="images/Cour Napoléon & Pyramid.jpg" class="d-block w-100" alt="Louvre Pyramid">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Cour Napoléon & Pyramid</h5>
+                <p>Iconic glass pyramid entrance and courtyard.</p>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+              <img src="images/Mona Lisa.jpg" class="d-block w-100" alt="Mona Lisa">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Mona Lisa</h5>
+                <p>Leonardo da Vinci’s masterpiece — prime photo/queue spot.</p>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+              <img src="images/Winged Victory of Samothrace.jpg" class="d-block w-100" alt="Winged Victory">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Winged Victory of Samothrace</h5>
+                <p>Ancient Greek sculpture at the Daru staircase.</p>
+              </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="carousel-item">
+              <img src="images/Grand Galleries.jpg" class="d-block w-100" alt="Louvre Gallery">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Grand Galleries</h5>
+                <p>Renaissance paintings, sculpture halls & decorative arts.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#louvreCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#louvreCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+
+        <!-- Louvre Itinerary -->
+        <div class="mt-4">
+          <h5>📅 Suggested Visit (Half–Full Day)</h5>
+          <ul>
+            <li><strong>Morning:</strong> Enter via Pyramid → Mona Lisa → Salle des États</li>
+            <li><strong>Midday:</strong> Winged Victory → Denon Wing galleries → Lunch</li>
+            <li><strong>Afternoon:</strong> Sully & Richelieu wings → Decorative arts → Exit via Seine walk</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="modal-footer d-flex justify-content-between">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+
+        <button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#louvreMoreDetails">
+          More Details
+        </button>
+      </div>
+
+      <!-- More Details -->
+      <div class="collapse p-3 border-top" id="louvreMoreDetails">
+        <h6>Contact & Booking</h6>
+        <p>📞 Phone: +91 9677519253, 6382073734<br>
+           📧 Email: mptravelsmadurai@gmail.com<br>
+           </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Louvre CSS: keep all slides same size -->
+<style>
+  #louvreCarousel .carousel-item img {
+    height: 380px;
+    width: 100%;
+    object-fit: cover;
+  }
+</style>
+<!-- Musee d'Orsay Card -->
+<div class="col-md-4" data-aos="flip-left">
+  <div class="card package-card">
+    <img src="images/orsay.jpg" class="card-img-top" alt="Musée d'Orsay">
+    <div class="card-body">
+      <h5 class="card-title">Musée d'Orsay</h5>
+      <p class="card-text">Impressionist & post-impressionist masterpieces in a beaux-arts former station.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#orsayModal">
+        View Plan
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Musee d'Orsay Modal -->
+<div class="modal fade" id="orsayModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Musée d'Orsay – Itinerary & Highlights</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <!-- Orsay Carousel -->
+        <div id="orsayCarousel"
+             class="carousel slide"
+             data-bs-ride="carousel"
+             data-bs-interval="2500"
+             data-bs-pause="hover">
+
+          <div class="carousel-inner">
+
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+              <img src="images/Orsay Clock.jpg" class="d-block w-100" alt="Orsay Clock">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Orsay Clock</h5>
+                <p>Iconic giant clock & panoramic views across the Seine.</p>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+              <img src="images/Van Gogh & Impressionists.jpg" class="d-block w-100" alt="Van Gogh">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Van Gogh & Impressionists</h5>
+                <p>Highlights include Monet, Renoir, Degas & Van Gogh.</p>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+              <img src="images/Beaux-Arts Interior.jpg" class="d-block w-100" alt="Orsay Interior">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Beaux-Arts Interior</h5>
+                <p>Former railway station transformed into a museum with grand halls.</p>
+              </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="carousel-item">
+              <img src="images/Impressionist Galleries.jpg" class="d-block w-100" alt="Orsay Gallery">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Impressionist Galleries</h5>
+                <p>Walk through curated rooms of 19th-century art.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#orsayCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#orsayCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+
+        <!-- Orsay Itinerary -->
+        <div class="mt-4">
+          <h5>📅 Suggested Visit (2–3 hours)</h5>
+          <ul>
+            <li><strong>Start:</strong> Grand clock view & upper galleries</li>
+            <li><strong>Middle:</strong> Impressionist rooms (Monet, Renoir)</li>
+            <li><strong>End:</strong> Van Gogh room & riverside terrace</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="modal-footer d-flex justify-content-between">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+
+        <button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#orsayMoreDetails">
+          More Details
+        </button>
+      </div>
+
+      <!-- More Details -->
+      <div class="collapse p-3 border-top" id="orsayMoreDetails">
+        <h6>Contact & Booking</h6>
+        <p>📞 Phone: +91 9677519253, 6382073734<br>
+           📧 Email: mptravelsmadurai@gmail.com<br>
+           </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Orsay CSS -->
+<style>
+  #orsayCarousel .carousel-item img {
+    height: 380px;
+    width: 100%;
+    object-fit: cover;
+  }
+</style>
+
+
+      <!-- Montmartre & Sacré-Cœur Card -->
+<div class="col-md-4" data-aos="flip-left">
+  <div class="card package-card">
+    <img src="images/montmartre.jpg" class="card-img-top" alt="Montmartre & Sacré-Cœur">
+    <div class="card-body">
+      <h5 class="card-title">Montmartre & Sacré-Cœur</h5>
+      <p class="card-text">Artistic hilltop streets & iconic white basilica views.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#montmartreModal">
+        View Plan
+      </button>
+    </div>
+  </div>
+</div>
+<!-- Montmartre & Sacré-Cœur Modal -->
+<div class="modal fade" id="montmartreModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Montmartre & Sacré-Cœur – Tour Itinerary</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <!-- Slideshow -->
+        <div id="montmartreCarousel"
+             class="carousel slide"
+             data-bs-ride="carousel"
+             data-bs-interval="2500"
+             data-bs-pause="hover">
+
+          <div class="carousel-inner">
+
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+              <img src="images/sacre_coeur.jpg" class="d-block w-100" alt="Sacré-Cœur Basilica">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Sacré-Cœur Basilica</h5>
+                <p>Iconic church with one of the best views of Paris.</p>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+              <img src="images/Montmartre Streets.jpg" class="d-block w-100" alt="Montmartre Streets">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Montmartre Streets</h5>
+                <p>Historic cobblestone lanes full of charm & artists.</p>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+              <img src="images/Place du Tertre.jpg" class="d-block w-100" alt="Place du Tertre Montmartre">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Place du Tertre</h5>
+                <p>Famous square where artists paint live portraits.</p>
+              </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="carousel-item">
+              <img src="images/Montmartre Funicular.jpg" class="d-block w-100" alt="Montmartre Funicular">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Montmartre Funicular</h5>
+                <p>Short scenic ride to reach the Sacré-Cœur hilltop.</p>
+              </div>
+            </div>
+
+            <!-- Slide 5 -->
+            <div class="carousel-item">
+              <img src="images/Paris Viewpoint.jpg" class="d-block w-100" alt="Paris View from Montmartre">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Paris Viewpoint</h5>
+                <p>Amazing panoramic view of Paris from the basilica steps.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#montmartreCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#montmartreCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+
+        </div>
+
+        <!-- Itinerary -->
+        <div class="mt-4">
+          <h5>📅 1 Day Montmartre & Sacré-Cœur Tour Plan</h5>
+          <ul>
+            <li><strong>Morning:</strong> Funicular Ride → Sacré-Cœur Basilica → Viewpoint</li>
+            <li><strong>Afternoon:</strong> Explore Montmartre Streets → Place du Tertre</li>
+            <li><strong>Evening:</strong> Cafés, Artists' Square, Souvenir Market</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="modal-footer d-flex justify-content-between">
+
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+
+        <button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#montmoreDetails">
+          More Details
+        </button>
+
+      </div>
+
+      <!-- More Details Section -->
+      <div class="collapse p-3 border-top" id="montmoreDetails">
+        <h6>Contact Us for More Information</h6>
+        <p>
+          📞 Phone: +91 9677519253, 6382073734<br>
+          📧 Email: mptravelsmadurai@gmail.com <br>
+         
+        </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  #montmartreCarousel .carousel-item img {
+    height: 380px;
+    width: 100%;
+    object-fit: cover;
+  }
+</style>
+
+<!-- Versailles Day Trip Card -->
+<div class="col-md-4" data-aos="flip-left">
+  <div class="card package-card">
+    <img src="images/versailles.jpg" class="card-img-top" alt="Versailles Day Trip">
+    <div class="card-body">
+      <h5 class="card-title">Versailles Day Trip</h5>
+      <p class="card-text">Royal palace, hall of mirrors & grand gardens.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#versaillesModal">
+        View Plan
+      </button>
+    </div>
+  </div>
+</div>
+<!-- Versailles Modal -->
+<div class="modal fade" id="versaillesModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Versailles Day Trip – Tour Itinerary</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <!-- Versailles Slideshow -->
+        <div id="versaillesCarousel"
+             class="carousel slide"
+             data-bs-ride="carousel"
+             data-bs-interval="2500"
+             data-bs-pause="hover">
+
+          <div class="carousel-inner">
+
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+              <img src="images/Palace of Versailles.jpg" class="d-block w-100" alt="Palace of Versailles">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Palace of Versailles</h5>
+                <p>Former royal residence with unmatched architecture.</p>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+              <img src="images/Hall of Mirrors.jpg" class="d-block w-100" alt="Hall of Mirrors">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Hall of Mirrors</h5>
+                <p>The most iconic room with chandeliers & mirrored walls.</p>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+              <img src="images/versailles_garden.jpg" class="d-block w-100" alt="Versailles Gardens">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Gardens of Versailles</h5>
+                <p>Fountain shows, sculptures & perfectly designed gardens.</p>
+              </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="carousel-item">
+              <img src="images/Grand Trianon.jpg" class="d-block w-100" alt="Grand Trianon">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Grand Trianon</h5>
+                <p>Pastel pink marble palace used as royal retreat.</p>
+              </div>
+            </div>
+
+            <!-- Slide 5 -->
+            <div class="carousel-item">
+              <img src="images/Musical Fountain Show.jpg" class="d-block w-100" alt="Versailles Fountain Show">
+              <div class="carousel-caption d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                <h5>Musical Fountain Show</h5>
+                <p>Famous water show synchronized with classical music.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#versaillesCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+
+          <button class="carousel-control-next" type="button" data-bs-target="#versaillesCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+
+        </div>
+
+        <!-- Itinerary -->
+        <div class="mt-4">
+          <h5>📅 1 Day Versailles Tour Plan</h5>
+          <ul>
+            <li><strong>Morning:</strong> Palace Tour – State Apartments → Hall of Mirrors</li>
+            <li><strong>Afternoon:</strong> Gardens Walk → Musical Fountain Show</li>
+            <li><strong>Evening:</strong> Grand Trianon → Queen’s Hamlet → Return to Paris</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="modal-footer d-flex justify-content-between">
+
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+
+        <button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#versaillesMoreDetails">
+          More Details
+        </button>
+
+      </div>
+
+      <!-- More Details -->
+      <div class="collapse p-3 border-top" id="versaillesMoreDetails">
+        <h6>Contact Us for More Information</h6>
+        <p>
+          📞 Phone: +91 9677519253, 6382073734<br>
+          📧 Email: mptravelsmadurai@gmail.com <br>
+          
+        </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+<style>
+  #versaillesCarousel .carousel-item img {
+    height: 380px;
+    width: 100%;
+    object-fit: cover;
+  }
+</style>
+
+
+    </div><!-- /row -->
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-row">
+      <!-- Logo & Description -->
+      <div class="footer-col" data-aos="fade-right">
+        <img src="images/mp-logo.png" alt="mp Travels" class="footer-logo">
+        <p>Best Travel, Tours and Car Services in South India. We offer special packages.</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <!-- Information Links -->
+        <div class="footer-col" data-aos="fade-right">
+          <h4>Information</h4>
+          <ul>
+            <li><a href="index.php">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="packages.php">Packages</a></li>
+            <li><a href="contact.php">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Packages Links -->
+        <div class="footer-col" data-aos="fade-right">
+          <h4>Popular Packages</h4>
+          <ul>
+            <li><a href="maldives.html">Maldives</a></li>
+            <li><a href="paris.html">Paris</a></li>
+            <li><a href="dubai.html">Dubai</a></li>
+            <li><a href="india.html">India</a></li>
+          </ul>
+        </div>
+
+      <!-- Contact Info -->
+      <div class="footer-col" data-aos="fade-right">
+        <h4>Official Info</h4>
+        <p><strong>Head Office:</strong> 28 Muthuramalingapuram, 2nd Street, K. Pudur, Madurai-7.</p>
+        <p><strong>Email:</strong> mptravelsmadurai@gmail.com</p>
+        <p><strong>Phone:</strong> +91 9677519253, 6382073734</p>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <hr>
+    <div class="footer-bottom text-center">
+      <p>&copy; <span id="year"></span> MP Travels. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+<!-- ✅ WhatsApp Floating Button -->
+  <a href="https://wa.me/919677519253" class="whatsapp-float" target="_blank" title="Chat with us on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+<script>
+let c = init("canvas"),
+  w = (canvas.width = window.innerWidth),
+  h = (canvas.height = window.innerHeight);
+
+class firefly {
+  constructor() {
+    this.x = Math.random() * w;
+    this.y = Math.random() * h;
+    this.s = Math.random() * 2;
+    this.ang = Math.random() * 2 * Math.PI;
+    this.v = (this.s * this.s) / 4;
+  }
+  move() {
+    this.x += this.v * Math.cos(this.ang);
+    this.y += this.v * Math.sin(this.ang);
+    this.ang += Math.random() * (20 * Math.PI / 180) - (10 * Math.PI / 180);
+  }
+  show() {
+    c.beginPath();
+    c.arc(this.x, this.y, this.s, 0, 2 * Math.PI);
+    c.fillStyle = "#fddba3";
+    c.shadowBlur = 8;      /* soft glow effect */
+    c.shadowColor = "#fddba3";
+    c.fill();
+  }
+}
+
+let f = [];
+
+function draw() {
+  if (f.length < 100) {
+    for (let j = 0; j < 10; j++) f.push(new firefly());
+  }
+  for (let i = 0; i < f.length; i++) {
+    f[i].move();
+    f[i].show();
+    if (f[i].x < 0 || f[i].x > w || f[i].y < 0 || f[i].y > h) {
+      f.splice(i, 1);
+    }
+  }
+}
+
+function init(elemid) {
+  let canvas = document.getElementById(elemid),
+    c = canvas.getContext("2d");
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+  return c;
+}
+
+window.requestAnimFrame = (function() {
+  return (
+    window.requestAnimationFrame ||
+    window.webkitRequestAnimationFrame ||
+    window.mozRequestAnimationFrame ||
+    function(callback) {
+      window.setTimeout(callback, 1000 / 60);
+    }
+  );
+})();
+
+function loop() {
+  window.requestAnimFrame(loop);
+  c.clearRect(0, 0, w, h);
+  draw();
+}
+
+window.addEventListener("resize", function() {
+  w = canvas.width = window.innerWidth;
+  h = canvas.height = window.innerHeight;
+});
+
+loop();
+</script>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/index.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+        AOS.init({
+            duration: 1000, // animation duration in ms
+            offset: 100, // offset (in px) from the original trigger point
+            once: true, // whether animation should happen only once
+        });
+    </script>
+</body>
+</html>

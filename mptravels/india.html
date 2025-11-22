@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TravelMate - India</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="packages.css">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  <style>
+    .place-img {
+      height: 150px;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+    .package-card {
+      margin-bottom: 30px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <div>
+    <img src="images/mp-logo.png" alt="TravelMate Logo" class="logo img-fluid me-2">
+    <a class="navbar-brand" href="#">MP Travels</a></div>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.php">Home</a></li>
+
+        <!-- Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link active" href="packages.html">Packages</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="india.html">India</a></li>
+            <li><a class="dropdown-item" href="switzerland.html">Switzerland</a></li>
+            <li><a class="dropdown-item" href="maldives.html">Maldives</a></li>
+            <li><a class="dropdown-item" href="dubai.html">Dubai</a></li>
+            <li><a class="dropdown-item" href="thailand.html">Thailand</a></li>
+            <li><a class="dropdown-item" href="singapore.html">Singapore</a></li>
+            <li><a class="dropdown-item" href="paris.html">Paris</a></li>
+            <li><a class="dropdown-item" href="italy.html">Italy</a></li>
+            <li><a class="dropdown-item" href="london.html">London</a></li>
+            <li><a class="dropdown-item" href="usa.html">USA</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.php">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.php">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <!-- Hero Section -->
+  <header class="packages-hero text-white text-center d-flex align-items-center"
+          style="background-image:url('images/india_hero.jpg');">
+          <!-- Firefly animation background -->
+  <canvas id="canvas"></canvas>
+    <div class="container">
+      <h1 class="display-4" data-aos="fade-up">Explore Incredible India</h1>
+      <p class="lead" data-aos="fade-up">From culture to history, discover the beauty of India!</p>
+    </div>
+  </header>
+
+  <!-- India Packages Section -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4">
+<!-- Tamil Nadu Card -->
+<div class="col-md-4" data-aos="flip-left">
+  <div class="card package-card">
+    <img src="images/tamilnadu.jpeg" class="card-img-top" alt="Tamil Nadu">
+    <div class="card-body">
+      <h5 class="card-title">Tamil Nadu</h5>
+      <p class="card-text">Temples, hills & cultural treasures.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#tamilModal">View Plan</button>
+    </div>
+  </div>
+</div>
+
+<!-- Tamil Nadu Modal -->
+<div class="modal fade" id="tamilModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Tamil Nadu Tour Itinerary</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <!-- Carousel / Slideshow -->
+        <div id="tamilCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2500" data-bs-pause="hover" data-bs-ride="carousel">
+
+          <div class="carousel-inner">
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+              <img src="images/chennai.jpg" class="d-block w-100" alt="Chennai">
+              <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>Chennai</h5>
+                <p>Marina Beach, Kapaleeshwarar Temple, Government Museum.</p>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+              <img src="images/maha.jpg" class="d-block w-100" alt="Mahabalipuram">
+              <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>Mahabalipuram</h5>
+                <p>Shore Temple, Five Rathas & UNESCO heritage monuments.</p>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+              <img src="images/ooty.jpg" class="d-block w-100" alt="Ooty">
+              <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>Ooty</h5>
+                <p>Botanical Garden, Doddabetta Peak, Boat House.</p>
+              </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="carousel-item">
+              <img src="images/kaniyakumari.jpg" class="d-block w-100" alt="Kanyakumari">
+              <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>Kanyakumari</h5>
+                <p>Vivekananda Rock, Thiruvalluvar Statue, Sunset Point.</p>
+              </div>
+            </div>
+
+            <!-- Slide 5 -->
+            <div class="carousel-item">
+              <img src="images/kodai.jpg" class="d-block w-100" alt="Kodaikanal">
+              <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>Kodaikanal</h5>
+                <p>Kodaikanal Lake, Coaker’s Walk, Pillar Rocks, Bryant Park.</p>
+              </div>
+            </div>
+
+            <!-- Slide 6 -->
+            <div class="carousel-item">
+              <img src="images/ram.jpg" class="d-block w-100" alt="Rameswaram">
+              <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>Rameswaram</h5>
+                <p>Pamban Bridge, Ramanathaswamy Temple, Dhanushkodi.</p>
+              </div>
+            </div>
+
+          </div>
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#tamilCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#tamilCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+
+        </div>
+
+        <!-- Itinerary Section -->
+        <div class="mt-4">
+          <h5>📅 5 Days Tamil Nadu Tour Plan</h5>
+          <ul>
+            <li><strong>Day 1:</strong> Arrival in Chennai – Marina Beach, Mylapore</li>
+            <li><strong>Day 2:</strong> Mahabalipuram + Kanchipuram</li>
+            <li><strong>Day 3:</strong> Travel to Ooty – Tea Factory, Lake</li>
+            <li><strong>Day 4:</strong> Ooty sightseeing – Doddabetta, Rose Garden</li>
+            <li><strong>Day 5:</strong> Kanyakumari or Rameswaram (as per selection)</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="modal-footer d-flex justify-content-between">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+
+        <!-- More Details Button -->
+        <button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#moreDetails">
+          More Details
+        </button>
+      </div>
+
+      <!-- More Details Section -->
+      <div class="collapse p-3 border-top" id="moreDetails">
+        <h6>Contact Us for More Information</h6>
+        <p>📞 Phone: +91 9677519253, 6382073734<br>
+           📧 Email: mptravelsmadurai@gmail.com<br>
+           </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<style>
+  /* Ensure same image size across all slides */
+  #tamilCarousel .carousel-item img {
+    height: 380px;
+    object-fit: cover;
+    width: 100%;
+  }
+</style>
+
+<!-- Delhi Card -->
+<div class="col-md-4" data-aos="flip-left">
+  <div class="card package-card">
+    <img src="images/delhi.jpg" class="card-img-top" alt="Delhi">
+    <div class="card-body">
+      <h5 class="card-title">Delhi</h5>
+      <p class="card-text">Historic monuments, culture & modern attractions.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#delhiModal">View Plan</button>
+    </div>
+  </div>
+</div>
+
+<!-- Delhi Modal -->
+<div class="modal fade" id="delhiModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Delhi Tour Itinerary</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <!-- Delhi Carousel -->
+        <div id="delhiCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2500" data-bs-pause="hover" data-bs-ride="carousel">
+          <div class="carousel-inner">
+
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+              <img src="images/india1.jpg" class="d-block w-100" alt="India Gate">
+              <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>India Gate</h5>
+                <p>War memorial & iconic landmark of Delhi.</p>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+              <img src="images/redfort.jpg" class="d-block w-100" alt="Red Fort">
+              <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>Red Fort</h5>
+                <p>UNESCO World Heritage site & Mughal architecture masterpiece.</p>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+              <img src="images/qutab.jpeg" class="d-block w-100" alt="Qutub Minar">
+              <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>Qutub Minar</h5>
+                <p>Famous 73-meter tall UNESCO monument in Delhi.</p>
+              </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="carousel-item">
+              <img src="images/lotus.jpg" class="d-block w-100" alt="Lotus Temple">
+              <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>Lotus Temple</h5>
+                <p>Bahá'í House of Worship known for its unique lotus design.</p>
+              </div>
+            </div>
+
+            <!-- Slide 5 -->
+            <div class="carousel-item">
+              <img src="images/akshardham.jpg" class="d-block w-100" alt="Akshardham">
+              <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>Akshardham Temple</h5>
+                <p>Spiritual-cultural campus with stunning architecture.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#delhiCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#delhiCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+
+        <!-- Delhi Itinerary Section -->
+        <div class="mt-4">
+          <h5>📅 3 Days Delhi Tour Plan</h5>
+          <ul>
+            <li><strong>Day 1:</strong> India Gate, Rashtrapati Bhavan, Rajpath, Connaught Place</li>
+            <li><strong>Day 2:</strong> Red Fort, Jama Masjid, Chandni Chowk, Qutub Minar</li>
+            <li><strong>Day 3:</strong> Lotus Temple, Akshardham Temple, Humayun's Tomb</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="modal-footer d-flex justify-content-between">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#delhiMoreDetails">More Details</button>
+      </div>
+
+      <!-- More Details Section -->
+      <div class="collapse p-3 border-top" id="delhiMoreDetails">
+        <h6>Contact Us for More Information</h6>
+        <p>📞 Phone: +91 9677519253, 6382073734<br>
+           📧 Email: mptravelsmadurai@gmail.com<br>
+           </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<style>
+  /* Ensure same image size across all Delhi slides */
+  #delhiCarousel .carousel-item img {
+    height: 380px;
+    object-fit: cover;
+    width: 100%;
+  }
+</style>
+
+<!-- Agra Card -->
+<div class="col-md-4" data-aos="flip-left">
+  <div class="card package-card">
+    <img src="images/agra.jpg" class="card-img-top" alt="Agra">
+    <div class="card-body">
+      <h5 class="card-title">Agra</h5>
+      <p class="card-text">Majestic monuments & Mughal architecture.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#agraModal">View Plan</button>
+    </div>
+  </div>
+</div>
+
+<!-- Agra Modal -->
+<div class="modal fade" id="agraModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Agra Tour Itinerary</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <!-- Agra Carousel -->
+        <div id="agraCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2500" data-bs-pause="hover" data-bs-ride="carousel">
+          <div class="carousel-inner">
+
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+              <img src="images/taj.jpg" class="d-block w-100" alt="Taj Mahal">
+              <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>Taj Mahal</h5>
+                <p>One of the Seven Wonders of the World, symbol of love.</p>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+              <img src="images/agrafort.jpg" class="d-block w-100" alt="Agra Fort">
+              <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>Agra Fort</h5>
+                <p>Massive red sandstone fort built by Akbar.</p>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+              <img src="images/Fatehpur_Sikri1.jpg" class="d-block w-100" alt="Fatehpur Sikri">
+              <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>Fatehpur Sikri</h5>
+                <p>Historic Mughal city & UNESCO World Heritage site.</p>
+              </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="carousel-item">
+              <img src="images/Mehtab_Bagh.jpg" class="d-block w-100" alt="Mehtab Bagh">
+              <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>Mehtab Bagh</h5>
+                <p>Beautiful garden offering best view of Taj Mahal.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#agraCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#agraCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+
+        <!-- Agra Itinerary Section -->
+        <div class="mt-4">
+          <h5>📅 2 Days Agra Tour Plan</h5>
+          <ul>
+            <li><strong>Day 1:</strong> Taj Mahal, Agra Fort, Mehtab Bagh</li>
+            <li><strong>Day 2:</strong> Fatehpur Sikri, Local market visit</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="modal-footer d-flex justify-content-between">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#agraMoreDetails">More Details</button>
+      </div>
+
+      <!-- More Details Section -->
+      <div class="collapse p-3 border-top" id="agraMoreDetails">
+        <h6>Contact Us for More Information</h6>
+        <p>📞 Phone: +91 9677519253, 6382073734<br>
+           📧 Email: mptravelsmadurai@gmail.com<br>
+           </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<style>
+  /* Ensure same image size across all Agra slides */
+  #agraCarousel .carousel-item img {
+    height: 380px;
+    object-fit: cover;
+    width: 100%;
+  }
+</style>
+
+<!-- Jaipur Card -->
+<div class="col-md-4" data-aos="flip-left">
+  <div class="card package-card">
+    <img src="images/jaipur.jpg" class="card-img-top" alt="Jaipur">
+    <div class="card-body">
+      <h5 class="card-title">Jaipur</h5>
+      <p class="card-text">Royal palaces, forts & vibrant culture.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#jaipurModal">View Plan</button>
+    </div>
+  </div>
+</div>
+
+<!-- Jaipur Modal -->
+<div class="modal fade" id="jaipurModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Jaipur Tour Itinerary</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <!-- Jaipur Carousel -->
+        <div id="jaipurCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2500" data-bs-pause="hover" data-bs-ride="carousel">
+          <div class="carousel-inner">
+
+            <!-- Slide 1: Hawa Mahal -->
+            <div class="carousel-item active">
+              <img src="images/hawa.jpg" class="d-block w-100" alt="Hawa Mahal">
+              <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>Hawa Mahal</h5>
+                <p>Iconic palace known as the "Palace of Winds".</p>
+              </div>
+            </div>
+
+            <!-- Slide 2: Amber Fort -->
+            <div class="carousel-item">
+              <img src="images/amer.jpg" class="d-block w-100" alt="Amber Fort">
+              <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>Amber Fort</h5>
+                <p>Majestic fort offering elephant rides & stunning views.</p>
+              </div>
+            </div>
+
+            <!-- Slide 3: City Palace -->
+            <div class="carousel-item">
+              <img src="images/jaipur-city-palace.jpg" class="d-block w-100" alt="City Palace Jaipur">
+              <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>City Palace</h5>
+                <p>Royal residence with museums & courtyards.</p>
+              </div>
+            </div>
+
+            <!-- Slide 4: Jal Mahal -->
+            <div class="carousel-item">
+              <img src="images/jal.jpg" class="d-block w-100" alt="Jal Mahal">
+              <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>Jal Mahal</h5>
+                <p>Beautiful Water Palace in the middle of Man Sagar Lake.</p>
+              </div>
+            </div>
+
+            <!-- Slide 5: Jantar Mantar -->
+            <div class="carousel-item">
+              <img src="images/jantar.jpg" class="d-block w-100" alt="Jantar Mantar Jaipur">
+              <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>Jantar Mantar</h5>
+                <p>UNESCO site with ancient astronomical instruments.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#jaipurCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#jaipurCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+
+        <!-- Jaipur Itinerary -->
+        <div class="mt-4">
+          <h5>📅 3 Days Jaipur Tour Plan</h5>
+          <ul>
+            <li><strong>Day 1:</strong> Hawa Mahal, City Palace, Jantar Mantar</li>
+            <li><strong>Day 2:</strong> Amber Fort, Jaigarh Fort, Jal Mahal</li>
+            <li><strong>Day 3:</strong> Nahargarh Fort, Local market, Chokhi Dhani</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="modal-footer d-flex justify-content-between">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#jaipurMoreDetails">More Details</button>
+      </div>
+
+      <!-- More Details Section -->
+      <div class="collapse p-3 border-top" id="jaipurMoreDetails">
+        <h6>Contact Us for More Information</h6>
+        <p>📞 Phone: +91 9677519253, 6382073734<br>
+           📧 Email: mptravelsmadurai@gmail.com<br>
+           </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<style>
+  /* Same image size for Jaipur slides */
+  #jaipurCarousel .carousel-item img {
+    height: 380px;
+    object-fit: cover;
+    width: 100%;
+  }
+</style>
+
+<!-- Kerala Card -->
+<div class="col-md-4" data-aos="flip-left">
+  <div class="card package-card">
+    <img src="images/kerala.jpg" class="card-img-top" alt="Kerala">
+    <div class="card-body">
+      <h5 class="card-title">Kerala</h5>
+      <p class="card-text">Backwaters, beaches & lush green hill stations.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#keralaModal">View Plan</button>
+    </div>
+  </div>
+</div>
+
+<!-- Kerala Modal -->
+<div class="modal fade" id="keralaModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Kerala Tour Itinerary</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <!-- Kerala Carousel -->
+        <div id="keralaCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2500" data-bs-pause="hover" data-bs-ride="carousel">
+          <div class="carousel-inner">
+
+            <!-- Slide 1: Munnar -->
+            <div class="carousel-item active">
+              <img src="images/munnar.jpg" class="d-block w-100" alt="Munnar">
+              <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>Munnar</h5>
+                <p>Tea plantations, misty hills & scenic viewpoints.</p>
+              </div>
+            </div>
+
+            <!-- Slide 2: Alleppey Houseboat -->
+            <div class="carousel-item">
+              <img src="images/alleppey.jpg" class="d-block w-100" alt="Alleppey Houseboat">
+              <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>Alleppey Houseboat</h5>
+                <p>Relaxing backwater cruise through villages & lagoons.</p>
+              </div>
+            </div>
+
+            <!-- Slide 3: Kochi -->
+            <div class="carousel-item">
+              <img src="images/kochi.jpg" class="d-block w-100" alt="Kochi">
+              <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>Kochi</h5>
+                <p>Fort Kochi, Chinese fishing nets & heritage streets.</p>
+              </div>
+            </div>
+
+            <!-- Slide 4: Thekkady -->
+            <div class="carousel-item">
+              <img src="images/thekkady.jpg" class="d-block w-100" alt="Thekkady">
+              <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>Thekkady</h5>
+                <p>Periyar wildlife sanctuary & spice plantations.</p>
+              </div>
+            </div>
+
+            <!-- Slide 5: Kovalam Beach -->
+            <div class="carousel-item">
+              <img src="images/kovalam.jpg" class="d-block w-100" alt="Kovalam Beach">
+              <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>Kovalam Beach</h5>
+                <p>Golden sandy beach & lighthouse viewpoints.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#keralaCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#keralaCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+
+        <!-- Kerala Itinerary -->
+        <div class="mt-4">
+          <h5>📅 5 Days Kerala Tour Plan</h5>
+          <ul>
+            <li><strong>Day 1:</strong> Kochi city tour – Marine Drive, Fort Kochi</li>
+            <li><strong>Day 2:</strong> Munnar – Tea Garden, Top Station, Echo Point</li>
+            <li><strong>Day 3:</strong> Thekkady – Wildlife boating, Spice plantations</li>
+            <li><strong>Day 4:</strong> Alleppey – Houseboat stay & backwater cruise</li>
+            <li><strong>Day 5:</strong> Kovalam Beach – Lighthouse, Relax & return</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="modal-footer d-flex justify-content-between">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#keralaMoreDetails">More Details</button>
+      </div>
+
+      <!-- More Details Section -->
+      <div class="collapse p-3 border-top" id="keralaMoreDetails">
+        <h6>Contact Us for More Information</h6>
+        <p>📞 Phone: +91 9677519253, 6382073734<br>
+           📧 Email: mptravelsmadurai@gmail.com<br>
+           </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<style>
+  /* Same image size for Kerala slides */
+  #keralaCarousel .carousel-item img {
+    height: 380px;
+    object-fit: cover;
+    width: 100%;
+  }
+</style>
+
+<!-- Puri & Odisha Card -->
+<div class="col-md-4" data-aos="flip-left">
+  <div class="card package-card">
+    <img src="images/puri.jpg" class="card-img-top" alt="Puri & Odisha">
+    <div class="card-body">
+      <h5 class="card-title">Puri & Odisha</h5>
+      <p class="card-text">Temples, beaches & ancient heritage wonders.</p>
+      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#odishaModal">View Plan</button>
+    </div>
+  </div>
+</div>
+
+<!-- Odisha Modal -->
+<div class="modal fade" id="odishaModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Puri & Odisha Tour Itinerary</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <!-- Odisha Carousel -->
+        <div id="odishaCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2500" data-bs-pause="hover" data-bs-ride="carousel">
+          <div class="carousel-inner">
+
+            <!-- Slide 1: Jagannath Temple -->
+            <div class="carousel-item active">
+              <img src="images/Jagannath_Temple.jpg" class="d-block w-100" alt="Jagannath Temple">
+              <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>Jagannath Temple – Puri</h5>
+                <p>One of the Char Dham pilgrimage sites of India.</p>
+              </div>
+            </div>
+
+            <!-- Slide 2: Puri Beach -->
+            <div class="carousel-item">
+              <img src="images/Puri_Beach.jpg" class="d-block w-100" alt="Puri Beach">
+              <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>Puri Beach</h5>
+                <p>Beautiful golden sand beach & sunrise views.</p>
+              </div>
+            </div>
+
+            <!-- Slide 3: Konark Sun Temple -->
+            <div class="carousel-item">
+              <img src="images/konark.jpg" class="d-block w-100" alt="Konark Sun Temple">
+              <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>Konark Sun Temple</h5>
+                <p>UNESCO heritage site known for chariot-shaped architecture.</p>
+              </div>
+            </div>
+
+            <!-- Slide 4: Chilika Lake -->
+            <div class="carousel-item">
+              <img src="images/Chilika_Lake.jpg" class="d-block w-100" alt="Chilika Lake">
+              <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>Chilika Lake</h5>
+                <p>Asia's largest brackish water lagoon & dolphin sightings.</p>
+              </div>
+            </div>
+
+            <!-- Slide 5: Dhauli Peace Pagoda -->
+            <div class="carousel-item">
+              <img src="images/Dhauli_Shanti_Stupa.jpg" class="d-block w-100" alt="Dhauli Shanti Stupa">
+              <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+                <h5>Dhauli Peace Pagoda</h5>
+                <p>Historic Buddhist monument symbolizing peace.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#odishaCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#odishaCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+
+        <!-- Odisha Itinerary -->
+        <div class="mt-4">
+          <h5>📅 4 Days Puri & Odisha Tour Plan</h5>
+          <ul>
+            <li><strong>Day 1:</strong> Arrival at Puri – Jagannath Temple Darshan, Puri Beach</li>
+            <li><strong>Day 2:</strong> Konark Sun Temple, Chandrabhaga Beach</li>
+            <li><strong>Day 3:</strong> Chilika Lake – Dolphin Point & Boat Ride</li>
+            <li><strong>Day 4:</strong> Dhauli Shanti Stupa, Bhubaneswar city tour & return</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="modal-footer d-flex justify-content-between">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#odishaMoreDetails">More Details</button>
+      </div>
+
+      <!-- More Details Section -->
+      <div class="collapse p-3 border-top" id="odishaMoreDetails">
+        <h6>Contact Us for More Information</h6>
+        <p>📞 Phone: +91 9677519253, 6382073734<br>
+           📧 Email: mptravelsmadurai@gmail.com<br>
+          </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<style>
+  /* Same image size for Odisha slides */
+  #odishaCarousel .carousel-item img {
+    height: 380px;
+    object-fit: cover;
+    width: 100%;
+  }
+</style>
+
+      </div>
+    </div>
+  </section>
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-row">
+      <!-- Logo & Description -->
+      <div class="footer-col" data-aos="fade-right">
+        <img src="images/mp-logo.png" alt="mp Travels" class="footer-logo">
+        <p>Best Travel, Tours and Car Services in South India. We offer special packages.</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <!-- Information Links -->
+        <div class="footer-col" data-aos="fade-right">
+          <h4>Information</h4>
+          <ul>
+            <li><a href="index.php">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li><a href="contact.php">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Packages Links -->
+        <div class="footer-col" data-aos="fade-right">
+          <h4>Popular Packages</h4>
+          <ul>
+            <li><a href="maldives.html">Maldives</a></li>
+            <li><a href="paris.html">Paris</a></li>
+            <li><a href="dubai.html">Dubai</a></li>
+            <li><a href="india.html">India</a></li>
+          </ul>
+        </div>
+
+      <!-- Contact Info -->
+      <div class="footer-col" data-aos="fade-right">
+        <h4>Official Info</h4>
+        <p><strong>Head Office:</strong> 28 Muthuramalingapuram, 2nd Street, K. Pudur, Madurai-7.</p>
+        <p><strong>Email:</strong> mptravelsmadurai@gmail.com</p>
+        <p><strong>Phone:</strong> +91 9677519253, 6382073734</p>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <hr>
+    <div class="footer-bottom text-center">
+      <p>&copy; <span id="year"></span> MP Travels. All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+<!-- ✅ WhatsApp Floating Button -->
+  <a href="https://wa.me/919677519253" class="whatsapp-float" target="_blank" title="Chat with us on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+<script>
+let c = init("canvas"),
+  w = (canvas.width = window.innerWidth),
+  h = (canvas.height = window.innerHeight);
+
+class firefly {
+  constructor() {
+    this.x = Math.random() * w;
+    this.y = Math.random() * h;
+    this.s = Math.random() * 2;
+    this.ang = Math.random() * 2 * Math.PI;
+    this.v = (this.s * this.s) / 4;
+  }
+  move() {
+    this.x += this.v * Math.cos(this.ang);
+    this.y += this.v * Math.sin(this.ang);
+    this.ang += Math.random() * (20 * Math.PI / 180) - (10 * Math.PI / 180);
+  }
+  show() {
+    c.beginPath();
+    c.arc(this.x, this.y, this.s, 0, 2 * Math.PI);
+    c.fillStyle = "#fddba3";
+    c.shadowBlur = 8;      /* soft glow effect */
+    c.shadowColor = "#fddba3";
+    c.fill();
+  }
+}
+
+let f = [];
+
+function draw() {
+  if (f.length < 100) {
+    for (let j = 0; j < 10; j++) f.push(new firefly());
+  }
+  for (let i = 0; i < f.length; i++) {
+    f[i].move();
+    f[i].show();
+    if (f[i].x < 0 || f[i].x > w || f[i].y < 0 || f[i].y > h) {
+      f.splice(i, 1);
+    }
+  }
+}
+
+function init(elemid) {
+  let canvas = document.getElementById(elemid),
+    c = canvas.getContext("2d");
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+  return c;
+}
+
+window.requestAnimFrame = (function() {
+  return (
+    window.requestAnimationFrame ||
+    window.webkitRequestAnimationFrame ||
+    window.mozRequestAnimationFrame ||
+    function(callback) {
+      window.setTimeout(callback, 1000 / 60);
+    }
+  );
+})();
+
+function loop() {
+  window.requestAnimFrame(loop);
+  c.clearRect(0, 0, w, h);
+  draw();
+}
+
+window.addEventListener("resize", function() {
+  w = canvas.width = window.innerWidth;
+  h = canvas.height = window.innerHeight;
+});
+
+loop();
+</script>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/index.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+        AOS.init({
+            duration: 1000, // animation duration in ms
+            offset: 100, // offset (in px) from the original trigger point
+            once: true, // whether animation should happen only once
+        });
+    </script>
+</body>
+</html>
